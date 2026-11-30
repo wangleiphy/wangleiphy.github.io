@@ -6,6 +6,8 @@
 
 ## Organized Events
 
+- **[Harnessing Quantum 2026](https://github.com/QuantumBFS/quantum.harness/)**
+  Hefei National Laboratory, July 2026
 - **[Agentic AI in Action!](vibe2026/)**
   IOP, Beijing, April 2026
 - **[Song Shan Lake Spring School: Deep Learning and Quantum Programming](https://github.com/QuantumBFS/SSSS)**
