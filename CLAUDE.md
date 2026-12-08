@@ -21,6 +21,7 @@ content/                  ← Edit these to update website content
 teaching-post.html        ← Viewer for content/teaching/*.md (via ?p= parameter)
 teaching.html, lectures.html ← Redirects to talks.html, kept so old links keep working
 index.html                ← Homepage (static HTML, not Markdown-driven)
+CV.pdf                    ← Compiled from ~/Library/Mobile Documents/com~apple~CloudDocs/CV/CV.tex (iCloud; see its CLAUDE.md)
 
 js/markdown-loader.js     ← Fetches and renders Markdown via marked.js
 css/modern-style.css      ← All styling (uses CSS variables in :root)
