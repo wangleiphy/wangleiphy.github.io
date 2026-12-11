@@ -2,6 +2,8 @@
 
 ## 2026
 
+- **[Three Rules Died. The Loop Lives.](teaching-post.html?p=software-engineering-agents)**
+  December 2026
 - **[Twelve Years in 36,000 Slides](teaching-post.html?p=slide-archaeology)**
   November 2026
 - **[Harnessing Quantum 2026：散记](teaching-post.html?p=harnessing-quantum-2026)**
