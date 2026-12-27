@@ -15,19 +15,24 @@ for s in re.split(r'(?m)^(?=## <img )',src)[1:]:
     P.append(dict(img=img,name=name,lab=lab,raw=b,html=md.render(b).replace("<p>（后续补充）",'<p class="add">（后续补充）').replace("<p>补一条",'<p class="add">补一条')))
 q,A=P[0],P[1:]
 SL=24
+def pos(y):
+    """slot on the timeline: one per year, with half a slot extra between +1 and 0 so that two rows are enough"""
+    return 15-y+.5*min(1,max(0,2*(1-y)))
 for i,a in enumerate(A):
     a['id']=f'a{i+1}'; m=re.match(r'PhD ([+-]\d+(?:\.\d+)?) 年(（[^）]*）)?(?:，(.+))?$',a['lab'])
     if m:
-        y=float(m.group(1)); a.update(sub=f'PhD {m.group(1)} 年{m.group(2) or ""}',city=m.group(3) or '',cls='post' if y>=0 else 'pre',slot=15-y)
+        y=float(m.group(1)); a.update(sub=f'PhD {m.group(1)} 年{m.group(2) or ""}',city=m.group(3) or '',cls='post' if y>=0 else 'pre',slot=pos(y))
     elif a['name']=='格格巫': a.update(sub=a['lab'],city='',cls='ai',slot=23)
     else: raise SystemExit(f"label not understood: {a['name']} {a['lab']}")
 for a in A:
     if a['cls']=='ai': a['html']='<details><summary><span class="o">展开回答</span><span class="c">收起回答</span></summary>\n'+a['html']+'</details>\n'
-seen={}; nodes=''
+seen=[]; nodes=''
 for a in A:
-    k=seen.get(a['slot'],0); seen[a['slot']]=k+1
-    nodes+=f'<a class="node {a["cls"]}" href="#{a["id"]}" style="left:{(a["slot"]+.5)/SL*100:.3f}%;--k:{k}"><img src="{a["img"]}" alt=""><span>{a["name"]}</span><small>{a["sub"].split("（")[0][4:].replace("-","−") if a["cls"]!="ai" else "AI"}</small></a>\n'
-ticks=''.join(f'<i style="left:{(15-y+.5)/SL*100:.3f}%"{" class=zero" if y==0 else ""}>{"拿到 PhD" if y==0 else ("+" if y>0 else "−")+str(abs(y))+" 年"}</i>' for y in (15,10,5,0,-6))
+    k=0  # lowest row where no avatar is less than one slot away
+    while any(j==k and abs(t-a["slot"])<1 for t,j in seen): k+=1
+    seen.append((a["slot"],k))
+    nodes+=f'<a class="node {a["cls"]}" href="#{a["id"]}" style="left:{(a["slot"]+.5)/SL*100:.3f}%;--k:{k}"><img src="{a["img"]}" alt=""><span>{a["name"]}</span></a>\n'
+ticks=''.join(f'<i style="left:{(pos(y)+.5)/SL*100:.3f}%"{" class=zero" if y==0 else ""}>{"拿到 PhD" if y==0 else ("+" if y>0 else "−")+str(abs(y))+" 年"}</i>' for y in (15,10,5,0,-6))
 ticks+=f'<i style="left:{23.5/SL*100:.3f}%">AI</i>'
 arts=''.join(f'''<article id="{a["id"]}" class="{a["cls"]}">
 <header><div class="who"><img src="{a["img"]}" alt=""><div><h2>{a["name"]}</h2><p><b>{a["sub"]}</b>{"<br>"+a["city"] if a["city"] else ""}</p></div></div></header>
@@ -56,7 +61,6 @@ h1 span{display:inline-block}h1{margin:0;text-align:center;text-wrap:balance;fon
 .node{position:absolute;bottom:calc(64px + var(--k)*84px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;color:var(--ink);text-decoration:none;font-size:14px;line-height:24px;white-space:nowrap}
 .node img{width:46px;height:46px;border-radius:50%;border:3px solid var(--c);background:var(--panel);object-fit:cover;transition:transform .2s}.node:hover img,.node:focus-visible img{transform:scale(1.18)}
 .node span{background:var(--bg);padding:0 3px}
-.node small{display:none}
 .axis{position:absolute;left:0;right:0;bottom:44px;height:2px;background:var(--ink)}.axis i{position:absolute;top:8px;transform:translateX(-50%);font-style:normal;font-size:14px;line-height:22px;color:var(--mut);white-space:nowrap}
 .axis i::before{content:"";position:absolute;left:50%;top:-13px;width:2px;height:10px;background:var(--ink)}.axis .zero{color:var(--ink);font-weight:600}
 .rail{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:32px}
@@ -72,8 +76,7 @@ blockquote{margin:2em 0 1em;padding:16px 22px;background:var(--panel);border-rad
 footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid var(--ink)}
 :focus-visible{outline:3px solid var(--post);outline-offset:3px}
 @media(max-width:820px){.wrap{padding:0 20px}.top{padding-top:40px}.ask{padding:24px 20px}.intro{padding:0}body{font-size:17px}.intro,.ask,.body{text-align:left}article{grid-template-columns:minmax(0,1fr);gap:28px;padding:52px 0}article header{position:static;display:flex;justify-content:space-between;align-items:center;gap:12px}.rail .wrap{justify-content:flex-start;scrollbar-width:none}.rail .wrap::-webkit-scrollbar{display:none}
-.asker{margin-top:28px}.asker img{width:60px;height:60px}.scroll{overflow:visible}.fan{height:auto;min-width:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:18px 4px;padding-top:24px}.fan svg,.axis{display:none}
-.node{position:static;transform:none;line-height:20px}.node span{margin-top:4px}.node small{display:block;font-size:12px;line-height:18px;color:var(--c)}.who img{width:60px;height:60px}}
+.asker,.scroll{display:none}.who img{width:60px;height:60px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.rail{display:none}article header{position:static}}
 '''
