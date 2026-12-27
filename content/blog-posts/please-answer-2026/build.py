@@ -26,7 +26,7 @@ for a in A:
 seen={}; nodes=''
 for a in A:
     k=seen.get(a['slot'],0); seen[a['slot']]=k+1
-    nodes+=f'<a class="node {a["cls"]}" href="#{a["id"]}" style="left:{(a["slot"]+.5)/SL*100:.3f}%;--k:{k}"><img src="{a["img"]}" alt=""><span>{a["name"]}</span></a>\n'
+    nodes+=f'<a class="node {a["cls"]}" href="#{a["id"]}" style="left:{(a["slot"]+.5)/SL*100:.3f}%;--k:{k}"><img src="{a["img"]}" alt=""><span>{a["name"]}</span><small>{a["sub"].split("（")[0][4:].replace("-","−") if a["cls"]!="ai" else "AI"}</small></a>\n'
 ticks=''.join(f'<i style="left:{(15-y+.5)/SL*100:.3f}%"{" class=zero" if y==0 else ""}>{"拿到 PhD" if y==0 else ("+" if y>0 else "−")+str(abs(y))+" 年"}</i>' for y in (15,10,5,0,-6))
 ticks+=f'<i style="left:{23.5/SL*100:.3f}%">AI</i>'
 arts=''.join(f'''<article id="{a["id"]}" class="{a["cls"]}">
@@ -56,6 +56,7 @@ h1 span{display:inline-block}h1{margin:0;text-align:center;text-wrap:balance;fon
 .node{position:absolute;bottom:calc(64px + var(--k)*84px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;color:var(--ink);text-decoration:none;font-size:14px;line-height:24px;white-space:nowrap}
 .node img{width:46px;height:46px;border-radius:50%;border:3px solid var(--c);background:var(--panel);object-fit:cover;transition:transform .2s}.node:hover img,.node:focus-visible img{transform:scale(1.18)}
 .node span{background:var(--bg);padding:0 3px}
+.node small{display:none}
 .axis{position:absolute;left:0;right:0;bottom:44px;height:2px;background:var(--ink)}.axis i{position:absolute;top:8px;transform:translateX(-50%);font-style:normal;font-size:14px;line-height:22px;color:var(--mut);white-space:nowrap}
 .axis i::before{content:"";position:absolute;left:50%;top:-13px;width:2px;height:10px;background:var(--ink)}.axis .zero{color:var(--ink);font-weight:600}
 .rail{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:32px}
@@ -70,7 +71,9 @@ blockquote{margin:2em 0 1em;padding:16px 22px;background:var(--panel);border-rad
 .body ul,.body ol{padding-left:1.5em;margin:0 0 1.1em}.body li{margin-bottom:.7em;padding-left:.3em}.body li p{margin:0}details p{margin:0 0 1.25em}details p:last-child{margin-bottom:0}summary{cursor:pointer;width:fit-content;padding:6px 0;color:var(--c);font-weight:600;text-align:left}details[open] summary{margin-bottom:.8em}details[open] .o,details:not([open]) .c{display:none}.body li::marker{color:var(--c);font-weight:600}.body a{color:var(--c);word-break:break-all}
 footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid var(--ink)}
 :focus-visible{outline:3px solid var(--post);outline-offset:3px}
-@media(max-width:820px){.wrap{padding:0 20px}.top{padding-top:40px}.ask{padding:24px 20px}.intro{padding:0}body{font-size:17px}.intro,.ask,.body{text-align:left}article{grid-template-columns:minmax(0,1fr);gap:28px;padding:52px 0}article header{position:static;display:flex;justify-content:space-between;align-items:center;gap:12px}.rail .wrap{justify-content:flex-start}}
+@media(max-width:820px){.wrap{padding:0 20px}.top{padding-top:40px}.ask{padding:24px 20px}.intro{padding:0}body{font-size:17px}.intro,.ask,.body{text-align:left}article{grid-template-columns:minmax(0,1fr);gap:28px;padding:52px 0}article header{position:static;display:flex;justify-content:space-between;align-items:center;gap:12px}.rail .wrap{justify-content:flex-start;scrollbar-width:none}.rail .wrap::-webkit-scrollbar{display:none}
+.asker{margin-top:28px}.asker img{width:60px;height:60px}.scroll{overflow:visible}.fan{height:auto;min-width:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:18px 4px;padding-top:24px}.fan svg,.axis{display:none}
+.node{position:static;transform:none;line-height:20px}.node span{margin-top:4px}.node small{display:block;font-size:12px;line-height:18px;color:var(--c)}.who img{width:60px;height:60px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.rail{display:none}article header{position:static}}
 '''
@@ -85,7 +88,7 @@ function draw(){const f=fan.getBoundingClientRect(),x0=f.width/2;svg.innerHTML='
 {const s=document.querySelector('.scroll');s.scrollLeft=(s.scrollWidth-s.clientWidth)/2}
 draw();addEventListener('resize',draw);
 const links=new Map([...document.querySelectorAll('.rail a')].map(a=>[a.hash.slice(1),a]));
-const io=new IntersectionObserver(es=>es.forEach(e=>links.get(e.target.id).classList.toggle('on',e.isIntersecting)),{rootMargin:'-30% 0px -69% 0px'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{const a=links.get(e.target.id);a.classList.toggle('on',e.isIntersecting);if(e.isIntersecting){const w=a.parentNode;w.scrollTo({left:a.offsetLeft-w.offsetLeft-(w.clientWidth-a.offsetWidth)/2,behavior:calm?'auto':'smooth'})}}),{rootMargin:'-30% 0px -69% 0px'});
 document.querySelectorAll('article,.ask').forEach(a=>io.observe(a));
 '''
 page=f'''<!DOCTYPE html>

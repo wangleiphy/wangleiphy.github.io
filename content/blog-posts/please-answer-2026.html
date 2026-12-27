@@ -19,6 +19,7 @@ h1 span{display:inline-block}h1{margin:0;text-align:center;text-wrap:balance;fon
 .node{position:absolute;bottom:calc(64px + var(--k)*84px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;color:var(--ink);text-decoration:none;font-size:14px;line-height:24px;white-space:nowrap}
 .node img{width:46px;height:46px;border-radius:50%;border:3px solid var(--c);background:var(--panel);object-fit:cover;transition:transform .2s}.node:hover img,.node:focus-visible img{transform:scale(1.18)}
 .node span{background:var(--bg);padding:0 3px}
+.node small{display:none}
 .axis{position:absolute;left:0;right:0;bottom:44px;height:2px;background:var(--ink)}.axis i{position:absolute;top:8px;transform:translateX(-50%);font-style:normal;font-size:14px;line-height:22px;color:var(--mut);white-space:nowrap}
 .axis i::before{content:"";position:absolute;left:50%;top:-13px;width:2px;height:10px;background:var(--ink)}.axis .zero{color:var(--ink);font-weight:600}
 .rail{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:32px}
@@ -33,12 +34,14 @@ blockquote{margin:2em 0 1em;padding:16px 22px;background:var(--panel);border-rad
 .body ul,.body ol{padding-left:1.5em;margin:0 0 1.1em}.body li{margin-bottom:.7em;padding-left:.3em}.body li p{margin:0}details p{margin:0 0 1.25em}details p:last-child{margin-bottom:0}summary{cursor:pointer;width:fit-content;padding:6px 0;color:var(--c);font-weight:600;text-align:left}details[open] summary{margin-bottom:.8em}details[open] .o,details:not([open]) .c{display:none}.body li::marker{color:var(--c);font-weight:600}.body a{color:var(--c);word-break:break-all}
 footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid var(--ink)}
 :focus-visible{outline:3px solid var(--post);outline-offset:3px}
-@media(max-width:820px){.wrap{padding:0 20px}.top{padding-top:40px}.ask{padding:24px 20px}.intro{padding:0}body{font-size:17px}.intro,.ask,.body{text-align:left}article{grid-template-columns:minmax(0,1fr);gap:28px;padding:52px 0}article header{position:static;display:flex;justify-content:space-between;align-items:center;gap:12px}.rail .wrap{justify-content:flex-start}}
+@media(max-width:820px){.wrap{padding:0 20px}.top{padding-top:40px}.ask{padding:24px 20px}.intro{padding:0}body{font-size:17px}.intro,.ask,.body{text-align:left}article{grid-template-columns:minmax(0,1fr);gap:28px;padding:52px 0}article header{position:static;display:flex;justify-content:space-between;align-items:center;gap:12px}.rail .wrap{justify-content:flex-start;scrollbar-width:none}.rail .wrap::-webkit-scrollbar{display:none}
+.asker{margin-top:28px}.asker img{width:60px;height:60px}.scroll{overflow:visible}.fan{height:auto;min-width:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(68px,1fr));gap:18px 4px;padding-top:24px}.fan svg,.axis{display:none}
+.node{position:static;transform:none;line-height:20px}.node span{margin-top:4px}.node small{display:block;font-size:12px;line-height:18px;color:var(--c)}.who img{width:60px;height:60px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.rail{display:none}article header{position:static}}
 </style></head><body>
 <div class="wrap"><section class="top"><h1><span>请回答2026</span></h1>
-<div class="intro"><p>一位参加过 <a href="https://wangleiphy.github.io/teaching-post.html?p=harnessing-quantum-2026">quantum.harness</a> 活动的同学发消息问了我下面这些问题。我回答了之后，又把问题转发在组会的聊天群请大家回答。下面是问题和所有的回答。这些回答是大家通过私聊发给我的，因此它们的上下文干净，彼此独立。</p>
+<div class="intro"><p>一位参加过 <a href="https://wangleiphy.github.io/teaching-post.html?p=harnessing-quantum-2026">quantum.harness</a> 活动的同学发消息问了我下面这些问题。我回答了之后，又把问题转发在组会的聊天群里请大家分别回答。下面是问题和所有回答。这些回答是大家通过私聊发给我的，因此它们的上下文干净，彼此独立。我按照回复者所处的职业阶段排列了这些解答。</p>
 </div><div class="ask" id="q"><p>王老师您好！之前参加过您的 harness 研讨会，最近自己也在做一些 AI for research 的尝试，有几个困惑想向您请教一下。</p>
 <p>感觉现在 model 的智力已经强大到一个非常惊人的程度。一方面有人在说「harness is dead」，另一方面又有人在搭建越来越复杂的 harness，试图训练出一个 Super PI agent。</p>
 <p>我自己最近一边疯狂调研各种 auto research 的工作，一边把 Codex 接上超算，任由它像脱缰的野马一样烧 token，尝试独立探索一些凝聚态物理的问题。</p>
@@ -50,32 +53,32 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 <p>感谢您的时间！</p>
 </div>
 <div class="asker"><a href="#q" title="回到问题" aria-label="回到问题"><img src="please-answer-2026/asker.png" alt=""></a></div></section>
-<div class="scroll"><nav class="fan" aria-label="按年级排列的回答者"><svg aria-hidden="true"></svg><a class="node post" href="#a1" style="left:2.083%;--k:0"><img src="please-answer-2026/wanglei.png" alt=""><span>王磊</span></a>
-<a class="node post" href="#a2" style="left:27.083%;--k:0"><img src="please-answer-2026/liujinguo.png" alt=""><span>刘金国</span></a>
-<a class="node post" href="#a3" style="left:43.750%;--k:0"><img src="please-answer-2026/tangwei.png" alt=""><span>唐维</span></a>
-<a class="node post" href="#a4" style="left:47.917%;--k:0"><img src="please-answer-2026/zhangqi.png" alt=""><span>张琦</span></a>
-<a class="node post" href="#a5" style="left:47.917%;--k:1"><img src="please-answer-2026/dongxinyang.png" alt=""><span>董馨阳</span></a>
-<a class="node post" href="#a6" style="left:52.083%;--k:0"><img src="please-answer-2026/zhangyueshui.png" alt=""><span>张越水</span></a>
-<a class="node post" href="#a7" style="left:56.250%;--k:0"><img src="please-answer-2026/yangqi.png" alt=""><span>仰旗</span></a>
-<a class="node post" href="#a8" style="left:56.250%;--k:1"><img src="please-answer-2026/zhangxingyu.png" alt=""><span>张兴宇</span></a>
-<a class="node post" href="#a9" style="left:62.500%;--k:0"><img src="please-answer-2026/lizihang.png" alt=""><span>李子航</span></a>
-<a class="node post" href="#a10" style="left:62.500%;--k:1"><img src="please-answer-2026/caozhendong.png" alt=""><span>曹振东</span></a>
-<a class="node pre" href="#a11" style="left:68.750%;--k:0"><img src="please-answer-2026/wangruisi.png" alt=""><span>王睿思</span></a>
-<a class="node pre" href="#a12" style="left:72.917%;--k:0"><img src="please-answer-2026/oushigang.png" alt=""><span>欧仕刚</span></a>
-<a class="node pre" href="#a13" style="left:72.917%;--k:1"><img src="please-answer-2026/qiaobei.png" alt=""><span>乔北</span></a>
-<a class="node pre" href="#a14" style="left:77.083%;--k:0"><img src="please-answer-2026/chaishengdu.png" alt=""><span>柴声都</span></a>
-<a class="node pre" href="#a15" style="left:81.250%;--k:0"><img src="please-answer-2026/liuzongyue.png" alt=""><span>刘宗岳</span></a>
-<a class="node pre" href="#a16" style="left:81.250%;--k:1"><img src="please-answer-2026/maokexiang.png" alt=""><span>毛柯翔</span></a>
-<a class="node pre" href="#a17" style="left:89.583%;--k:0"><img src="please-answer-2026/zhangyu.png" alt=""><span>张雨</span></a>
-<a class="node ai" href="#a18" style="left:97.917%;--k:0"><img src="please-answer-2026/gegewu.png" alt=""><span>格格巫</span></a>
+<div class="scroll"><nav class="fan" aria-label="按年级排列的回答者"><svg aria-hidden="true"></svg><a class="node post" href="#a1" style="left:2.083%;--k:0"><img src="please-answer-2026/wanglei.png" alt=""><span>王磊</span><small>+15 年</small></a>
+<a class="node post" href="#a2" style="left:27.083%;--k:0"><img src="please-answer-2026/liujinguo.png" alt=""><span>刘金国</span><small>+9 年</small></a>
+<a class="node post" href="#a3" style="left:43.750%;--k:0"><img src="please-answer-2026/tangwei.png" alt=""><span>唐维</span><small>+5 年</small></a>
+<a class="node post" href="#a4" style="left:47.917%;--k:0"><img src="please-answer-2026/zhangqi.png" alt=""><span>张琦</span><small>+4 年</small></a>
+<a class="node post" href="#a5" style="left:47.917%;--k:1"><img src="please-answer-2026/dongxinyang.png" alt=""><span>董馨阳</span><small>+4 年</small></a>
+<a class="node post" href="#a6" style="left:52.083%;--k:0"><img src="please-answer-2026/zhangyueshui.png" alt=""><span>张越水</span><small>+3 年</small></a>
+<a class="node post" href="#a7" style="left:56.250%;--k:0"><img src="please-answer-2026/yangqi.png" alt=""><span>仰旗</span><small>+2 年</small></a>
+<a class="node post" href="#a8" style="left:56.250%;--k:1"><img src="please-answer-2026/zhangxingyu.png" alt=""><span>张兴宇</span><small>+2 年</small></a>
+<a class="node post" href="#a9" style="left:62.500%;--k:0"><img src="please-answer-2026/lizihang.png" alt=""><span>李子航</span><small>+0.5 年</small></a>
+<a class="node post" href="#a10" style="left:62.500%;--k:1"><img src="please-answer-2026/caozhendong.png" alt=""><span>曹振东</span><small>+0.5 年</small></a>
+<a class="node pre" href="#a11" style="left:68.750%;--k:0"><img src="please-answer-2026/wangruisi.png" alt=""><span>王睿思</span><small>−1 年</small></a>
+<a class="node pre" href="#a12" style="left:72.917%;--k:0"><img src="please-answer-2026/oushigang.png" alt=""><span>欧仕刚</span><small>−2 年</small></a>
+<a class="node pre" href="#a13" style="left:72.917%;--k:1"><img src="please-answer-2026/qiaobei.png" alt=""><span>乔北</span><small>−2 年</small></a>
+<a class="node pre" href="#a14" style="left:77.083%;--k:0"><img src="please-answer-2026/chaishengdu.png" alt=""><span>柴声都</span><small>−3 年</small></a>
+<a class="node pre" href="#a15" style="left:81.250%;--k:0"><img src="please-answer-2026/liuzongyue.png" alt=""><span>刘宗岳</span><small>−4 年</small></a>
+<a class="node pre" href="#a16" style="left:81.250%;--k:1"><img src="please-answer-2026/maokexiang.png" alt=""><span>毛柯翔</span><small>−4 年</small></a>
+<a class="node pre" href="#a17" style="left:89.583%;--k:0"><img src="please-answer-2026/zhangyu.png" alt=""><span>张雨</span><small>−6 年</small></a>
+<a class="node ai" href="#a18" style="left:97.917%;--k:0"><img src="please-answer-2026/gegewu.png" alt=""><span>格格巫</span><small>AI</small></a>
 <div class="axis"><i style="left:2.083%">+15 年</i><i style="left:22.917%">+10 年</i><i style="left:43.750%">+5 年</i><i style="left:64.583%" class=zero>拿到 PhD</i><i style="left:89.583%">−6 年</i><i style="left:97.917%">AI</i></div></nav></div></div>
 <nav class="rail" aria-label="跳到某位的回答"><div class="wrap"><a href="#q" class="ai" title="问题" aria-label="问题"><img src="please-answer-2026/asker.png" alt=""></a><a href="#a1" class="post" title="王磊" aria-label="王磊"><img src="please-answer-2026/wanglei.png" alt=""></a><a href="#a2" class="post" title="刘金国" aria-label="刘金国"><img src="please-answer-2026/liujinguo.png" alt=""></a><a href="#a3" class="post" title="唐维" aria-label="唐维"><img src="please-answer-2026/tangwei.png" alt=""></a><a href="#a4" class="post" title="张琦" aria-label="张琦"><img src="please-answer-2026/zhangqi.png" alt=""></a><a href="#a5" class="post" title="董馨阳" aria-label="董馨阳"><img src="please-answer-2026/dongxinyang.png" alt=""></a><a href="#a6" class="post" title="张越水" aria-label="张越水"><img src="please-answer-2026/zhangyueshui.png" alt=""></a><a href="#a7" class="post" title="仰旗" aria-label="仰旗"><img src="please-answer-2026/yangqi.png" alt=""></a><a href="#a8" class="post" title="张兴宇" aria-label="张兴宇"><img src="please-answer-2026/zhangxingyu.png" alt=""></a><a href="#a9" class="post" title="李子航" aria-label="李子航"><img src="please-answer-2026/lizihang.png" alt=""></a><a href="#a10" class="post" title="曹振东" aria-label="曹振东"><img src="please-answer-2026/caozhendong.png" alt=""></a><a href="#a11" class="pre" title="王睿思" aria-label="王睿思"><img src="please-answer-2026/wangruisi.png" alt=""></a><a href="#a12" class="pre" title="欧仕刚" aria-label="欧仕刚"><img src="please-answer-2026/oushigang.png" alt=""></a><a href="#a13" class="pre" title="乔北" aria-label="乔北"><img src="please-answer-2026/qiaobei.png" alt=""></a><a href="#a14" class="pre" title="柴声都" aria-label="柴声都"><img src="please-answer-2026/chaishengdu.png" alt=""></a><a href="#a15" class="pre" title="刘宗岳" aria-label="刘宗岳"><img src="please-answer-2026/liuzongyue.png" alt=""></a><a href="#a16" class="pre" title="毛柯翔" aria-label="毛柯翔"><img src="please-answer-2026/maokexiang.png" alt=""></a><a href="#a17" class="pre" title="张雨" aria-label="张雨"><img src="please-answer-2026/zhangyu.png" alt=""></a><a href="#a18" class="ai" title="格格巫" aria-label="格格巫"><img src="please-answer-2026/gegewu.png" alt=""></a></div></nav>
 <main class="wrap"><article id="a1" class="post">
 <header><div class="who"><img src="please-answer-2026/wanglei.png" alt=""><div><h2>王磊</h2><p><b>PhD +15 年</b><br>北京</p></div></div></header>
 <div class="body">
-<p>你好！你描述的困惑我感同身受。对我而言这样的感受也就是7月底我们办quantum harness活动的时候开始的。我认为这是AI能力变强自然产生的结果，有人说我们现在和AI一起研究就是在“骑龙”。我自己和组里同学一直也都在适应这种变化，最近几个月也在密切地切磋讨论中。</p>
-<p>目前的结论指向：人的关注点应放在提出有现实意义的问题，并设计不容易被hack的评估和验证方案上。 在研究过程中哪怕目前非常非常厉害的AI还是容易犯没有大局观，过度利用特定问题的结构给出不能够泛化的解决方案等方向性错误，所以人的理解反思还是有必要的。</p>
-<p>关于具体任务的性质的不同，我还有一些观察：如果任务是具体问题驱动的，只要验证可靠我们甚至愿意放弃不少对于细节的理解。而对于发展计算方法类的任务，我们尽量还是不停地push AI简化总结AI找到的解决方案，并消化它。因为这样才能够保证方法的可泛化性。</p>
+<p>你好！你描述的困惑我感同身受。对我而言这样的感受也就是7月底我们办quantum harness活动的时候开始的。我认为这是AI能力变强自然产生的结果，有人说我们现在和AI一起研究就是在“骑龙”。我自己和组里的同学一直也都在适应这种变化，最近几个月也在密切地切磋讨论中。</p>
+<p>目前的结论指向：人的关注点应放在提出有现实意义的问题，并设计不容易被hack的评估和验证方案上。 在研究过程中哪怕目前非常非常厉害的AI还是容易犯没有大局观，过度利用特定问题的结构，给出的解决方案不能够泛化等方向性错误，所以人的理解反思还是有必要的。</p>
+<p>关于具体任务的性质的不同，我还有一些观察：如果任务是具体问题驱动的，只要验证可靠，我们甚至愿意放弃不少对于细节的理解。而对于发展计算方法类的任务，我们尽量还是不停地push AI简化总结AI找到的解决方案，并消化它。因为这样才能够保证方法的可泛化性。</p>
 <p>最后，我自己还在试图对于AI autoresearch的过程形成一个科学的理解（token space sampling）从而更好地驾驭它， 一些不成熟的想法记录在我的报告slides中<a href="https://wangleiphy.github.io/talks.html">https://wangleiphy.github.io/talks.html</a> 希望有用！</p>
 </div>
 </article>
@@ -343,6 +346,6 @@ function draw(){const f=fan.getBoundingClientRect(),x0=f.width/2;svg.innerHTML='
 {const s=document.querySelector('.scroll');s.scrollLeft=(s.scrollWidth-s.clientWidth)/2}
 draw();addEventListener('resize',draw);
 const links=new Map([...document.querySelectorAll('.rail a')].map(a=>[a.hash.slice(1),a]));
-const io=new IntersectionObserver(es=>es.forEach(e=>links.get(e.target.id).classList.toggle('on',e.isIntersecting)),{rootMargin:'-30% 0px -69% 0px'});
+const io=new IntersectionObserver(es=>es.forEach(e=>{const a=links.get(e.target.id);a.classList.toggle('on',e.isIntersecting);if(e.isIntersecting){const w=a.parentNode;w.scrollTo({left:a.offsetLeft-w.offsetLeft-(w.clientWidth-a.offsetWidth)/2,behavior:calm?'auto':'smooth'})}}),{rootMargin:'-30% 0px -69% 0px'});
 document.querySelectorAll('article,.ask').forEach(a=>io.observe(a));
 </script></body></html>
