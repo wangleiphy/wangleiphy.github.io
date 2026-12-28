@@ -14,10 +14,10 @@ h1 span{display:inline-block}h1{margin:0;text-align:center;text-wrap:balance;fon
 .intro,.ask,.body{text-align:justify;text-autospace:normal;text-spacing-trim:trim-start;line-break:strict;hanging-punctuation:allow-end}
 .ask p{margin:0 0 1.15em}.ask p:last-child{margin:0}
 .asker{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:40px}.asker a{line-height:0;border-radius:50%}.asker img{width:72px;height:72px;border-radius:50%;transition:transform .2s}.asker a:hover img,.asker a:focus-visible img{transform:scale(1.1)}.ask{scroll-margin-top:32px}
-.scroll{overflow-x:auto}.fan{position:relative;height:400px;min-width:960px}
+.scroll{overflow-x:auto}.fan{position:relative;height:400px;min-width:1000px}
 .fan svg{position:absolute;inset:0;width:100%;height:100%}.fan path{fill:none;stroke:var(--c);stroke-width:1.6;opacity:.55;transition:opacity .2s,stroke-width .2s}.fan path.on{opacity:1;stroke-width:3.5}
 .node{position:absolute;bottom:calc(64px + var(--k)*84px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;color:var(--ink);text-decoration:none;font-size:14px;line-height:24px;white-space:nowrap}
-.node img{width:46px;height:46px;border-radius:50%;border:3px solid var(--c);background:var(--panel);object-fit:cover;transition:transform .2s}.node:hover img,.node:focus-visible img{transform:scale(1.18)}
+.node img{width:44px;height:44px;border-radius:50%;border:3px solid var(--c);background:var(--panel);object-fit:cover;transition:transform .2s}.node:hover img,.node:focus-visible img{transform:scale(1.18)}
 .node span{background:var(--bg);padding:0 3px}
 .axis{position:absolute;left:0;right:0;bottom:44px;height:2px;background:var(--ink)}.axis i{position:absolute;top:8px;transform:translateX(-50%);font-style:normal;font-size:14px;line-height:22px;color:var(--mut);white-space:nowrap}
 .axis i::before{content:"";position:absolute;left:50%;top:-13px;width:2px;height:10px;background:var(--ink)}.axis .zero{color:var(--ink);font-weight:600}
@@ -39,7 +39,7 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 @media print{.rail{display:none}article header{position:static}}
 </style></head><body>
 <div class="wrap"><section class="top"><h1><span>请回答2026</span></h1>
-<div class="intro"><p>一位参加过 <a href="https://wangleiphy.github.io/teaching-post.html?p=harnessing-quantum-2026">quantum.harness</a> 活动的同学发消息问了我下面这些问题。我回答了之后，又把问题转发在组会的聊天群里请大家分别回答。下面是问题和所有回答。这些回答是大家通过私聊发给我的，因此它们的上下文干净，彼此独立。我按照回复者所处的职业阶段排列了这些解答。</p>
+<div class="intro"><p>一位参加过 <a href="https://wangleiphy.github.io/teaching-post.html?p=harnessing-quantum-2026">Harnessing Quantum 2026</a> 活动的同学发消息问了我下面这些问题。我回答了之后，把问题转发在组会的聊天群里请大家分别回答。刘金国又接力把问题发到了他的组里。下面是问题和我们收集到的所有回答。这些回答都是大家通过私聊发给我的，因此它们的上下文彼此独立。我按照回复者所处的职业阶段排列了这些解答。</p>
 </div><div class="ask" id="q"><p>王老师您好！之前参加过您的 harness 研讨会，最近自己也在做一些 AI for research 的尝试，有几个困惑想向您请教一下。</p>
 <p>感觉现在 model 的智力已经强大到一个非常惊人的程度。一方面有人在说「harness is dead」，另一方面又有人在搭建越来越复杂的 harness，试图训练出一个 Super PI agent。</p>
 <p>我自己最近一边疯狂调研各种 auto research 的工作，一边把 Codex 接上超算，任由它像脱缰的野马一样烧 token，尝试独立探索一些凝聚态物理的问题。</p>
@@ -51,28 +51,30 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 <p>感谢您的时间！</p>
 </div>
 <div class="asker"><a href="#q" title="回到问题" aria-label="回到问题"><img src="please-answer-2026/asker.png" alt=""></a></div></section>
-<div class="scroll"><nav class="fan" aria-label="按年级排列的回答者"><svg aria-hidden="true"></svg><a class="node post" href="#a1" style="left:2.083%;--k:0"><img src="please-answer-2026/wanglei.png" alt=""><span>王磊</span></a>
-<a class="node post" href="#a2" style="left:27.083%;--k:0"><img src="please-answer-2026/liujinguo.png" alt=""><span>刘金国</span></a>
-<a class="node post" href="#a3" style="left:43.750%;--k:0"><img src="please-answer-2026/tangwei.png" alt=""><span>唐维</span></a>
-<a class="node post" href="#a4" style="left:47.917%;--k:0"><img src="please-answer-2026/zhangqi.png" alt=""><span>张琦</span></a>
-<a class="node post" href="#a5" style="left:47.917%;--k:1"><img src="please-answer-2026/dongxinyang.png" alt=""><span>董馨阳</span></a>
-<a class="node post" href="#a6" style="left:52.083%;--k:0"><img src="please-answer-2026/zhangyueshui.png" alt=""><span>张越水</span></a>
-<a class="node post" href="#a7" style="left:56.250%;--k:0"><img src="please-answer-2026/yangqi.png" alt=""><span>仰旗</span></a>
-<a class="node post" href="#a8" style="left:56.250%;--k:1"><img src="please-answer-2026/zhangxingyu.png" alt=""><span>张兴宇</span></a>
-<a class="node post" href="#a9" style="left:60.417%;--k:0"><img src="please-answer-2026/wangtao.png" alt=""><span>王韬</span></a>
-<a class="node post" href="#a10" style="left:64.583%;--k:0"><img src="please-answer-2026/lizihang.png" alt=""><span>李子航</span></a>
-<a class="node post" href="#a11" style="left:64.583%;--k:1"><img src="please-answer-2026/caozhendong.png" alt=""><span>曹振东</span></a>
-<a class="node pre" href="#a12" style="left:70.833%;--k:0"><img src="please-answer-2026/wangruisi.png" alt=""><span>王睿思</span></a>
-<a class="node pre" href="#a13" style="left:70.833%;--k:1"><img src="please-answer-2026/nizhongyi.png" alt=""><span>倪中一</span></a>
-<a class="node pre" href="#a14" style="left:75.000%;--k:0"><img src="please-answer-2026/oushigang.png" alt=""><span>欧仕刚</span></a>
-<a class="node pre" href="#a15" style="left:75.000%;--k:1"><img src="please-answer-2026/qiaobei.png" alt=""><span>乔北</span></a>
-<a class="node pre" href="#a16" style="left:79.167%;--k:0"><img src="please-answer-2026/chaishengdu.png" alt=""><span>柴声都</span></a>
-<a class="node pre" href="#a17" style="left:83.333%;--k:0"><img src="please-answer-2026/liuzongyue.png" alt=""><span>刘宗岳</span></a>
-<a class="node pre" href="#a18" style="left:83.333%;--k:1"><img src="please-answer-2026/maokexiang.png" alt=""><span>毛柯翔</span></a>
-<a class="node pre" href="#a19" style="left:91.667%;--k:0"><img src="please-answer-2026/zhangyu.png" alt=""><span>张雨</span></a>
-<a class="node ai" href="#a20" style="left:97.917%;--k:0"><img src="please-answer-2026/gegewu.png" alt=""><span>格格巫</span></a>
-<div class="axis"><i style="left:2.083%">+15 年</i><i style="left:22.917%">+10 年</i><i style="left:43.750%">+5 年</i><i style="left:66.667%" class=zero>拿到 PhD</i><i style="left:91.667%">−6 年</i><i style="left:97.917%">AI</i></div></nav></div></div>
-<nav class="rail" aria-label="跳到某位的回答"><div class="wrap"><a href="#q" class="ai" title="问题" aria-label="问题"><img src="please-answer-2026/asker.png" alt=""></a><a href="#a1" class="post" title="王磊" aria-label="王磊"><img src="please-answer-2026/wanglei.png" alt=""></a><a href="#a2" class="post" title="刘金国" aria-label="刘金国"><img src="please-answer-2026/liujinguo.png" alt=""></a><a href="#a3" class="post" title="唐维" aria-label="唐维"><img src="please-answer-2026/tangwei.png" alt=""></a><a href="#a4" class="post" title="张琦" aria-label="张琦"><img src="please-answer-2026/zhangqi.png" alt=""></a><a href="#a5" class="post" title="董馨阳" aria-label="董馨阳"><img src="please-answer-2026/dongxinyang.png" alt=""></a><a href="#a6" class="post" title="张越水" aria-label="张越水"><img src="please-answer-2026/zhangyueshui.png" alt=""></a><a href="#a7" class="post" title="仰旗" aria-label="仰旗"><img src="please-answer-2026/yangqi.png" alt=""></a><a href="#a8" class="post" title="张兴宇" aria-label="张兴宇"><img src="please-answer-2026/zhangxingyu.png" alt=""></a><a href="#a9" class="post" title="王韬" aria-label="王韬"><img src="please-answer-2026/wangtao.png" alt=""></a><a href="#a10" class="post" title="李子航" aria-label="李子航"><img src="please-answer-2026/lizihang.png" alt=""></a><a href="#a11" class="post" title="曹振东" aria-label="曹振东"><img src="please-answer-2026/caozhendong.png" alt=""></a><a href="#a12" class="pre" title="王睿思" aria-label="王睿思"><img src="please-answer-2026/wangruisi.png" alt=""></a><a href="#a13" class="pre" title="倪中一" aria-label="倪中一"><img src="please-answer-2026/nizhongyi.png" alt=""></a><a href="#a14" class="pre" title="欧仕刚" aria-label="欧仕刚"><img src="please-answer-2026/oushigang.png" alt=""></a><a href="#a15" class="pre" title="乔北" aria-label="乔北"><img src="please-answer-2026/qiaobei.png" alt=""></a><a href="#a16" class="pre" title="柴声都" aria-label="柴声都"><img src="please-answer-2026/chaishengdu.png" alt=""></a><a href="#a17" class="pre" title="刘宗岳" aria-label="刘宗岳"><img src="please-answer-2026/liuzongyue.png" alt=""></a><a href="#a18" class="pre" title="毛柯翔" aria-label="毛柯翔"><img src="please-answer-2026/maokexiang.png" alt=""></a><a href="#a19" class="pre" title="张雨" aria-label="张雨"><img src="please-answer-2026/zhangyu.png" alt=""></a><a href="#a20" class="ai" title="格格巫" aria-label="格格巫"><img src="please-answer-2026/gegewu.png" alt=""></a></div></nav>
+<div class="scroll"><nav class="fan" aria-label="按年级排列的回答者"><svg aria-hidden="true"></svg><a class="node post" href="#a1" style="left:2.000%;--k:0"><img src="please-answer-2026/wanglei.png" alt=""><span>王磊</span></a>
+<a class="node post" href="#a2" style="left:26.000%;--k:0"><img src="please-answer-2026/liujinguo.png" alt=""><span>刘金国</span></a>
+<a class="node post" href="#a3" style="left:42.000%;--k:0"><img src="please-answer-2026/tangwei.png" alt=""><span>唐维</span></a>
+<a class="node post" href="#a4" style="left:46.000%;--k:0"><img src="please-answer-2026/zhangqi.png" alt=""><span>张琦</span></a>
+<a class="node post" href="#a5" style="left:46.000%;--k:1"><img src="please-answer-2026/dongxinyang.png" alt=""><span>董馨阳</span></a>
+<a class="node post" href="#a6" style="left:50.000%;--k:0"><img src="please-answer-2026/zhangyueshui.png" alt=""><span>张越水</span></a>
+<a class="node post" href="#a7" style="left:54.000%;--k:0"><img src="please-answer-2026/yangqi.png" alt=""><span>仰旗</span></a>
+<a class="node post" href="#a8" style="left:54.000%;--k:1"><img src="please-answer-2026/zhangxingyu.png" alt=""><span>张兴宇</span></a>
+<a class="node post" href="#a9" style="left:58.000%;--k:0"><img src="please-answer-2026/wangtao.png" alt=""><span>王韬</span></a>
+<a class="node post" href="#a10" style="left:62.000%;--k:0"><img src="please-answer-2026/lizihang.png" alt=""><span>李子航</span></a>
+<a class="node post" href="#a11" style="left:62.000%;--k:1"><img src="please-answer-2026/caozhendong.png" alt=""><span>曹振东</span></a>
+<a class="node pre" href="#a12" style="left:68.000%;--k:0"><img src="please-answer-2026/wangruisi.png" alt=""><span>王睿思</span></a>
+<a class="node pre" href="#a13" style="left:68.000%;--k:1"><img src="please-answer-2026/nizhongyi.png" alt=""><span>倪中一</span></a>
+<a class="node pre" href="#a14" style="left:72.000%;--k:0"><img src="please-answer-2026/oushigang.png" alt=""><span>欧仕刚</span></a>
+<a class="node pre" href="#a15" style="left:74.000%;--k:1"><img src="please-answer-2026/qiaobei.png" alt=""><span>乔北</span></a>
+<a class="node pre" href="#a16" style="left:76.000%;--k:0"><img src="please-answer-2026/zhouhuanhai.png" alt=""><span>周唤海</span></a>
+<a class="node pre" href="#a17" style="left:80.000%;--k:0"><img src="please-answer-2026/chaishengdu.png" alt=""><span>柴声都</span></a>
+<a class="node pre" href="#a18" style="left:80.000%;--k:1"><img src="please-answer-2026/xiweipan.png" alt=""><span>潘锡伟</span></a>
+<a class="node pre" href="#a19" style="left:84.000%;--k:0"><img src="please-answer-2026/liuzongyue.png" alt=""><span>刘宗岳</span></a>
+<a class="node pre" href="#a20" style="left:84.000%;--k:1"><img src="please-answer-2026/maokexiang.png" alt=""><span>毛柯翔</span></a>
+<a class="node pre" href="#a21" style="left:92.000%;--k:0"><img src="please-answer-2026/zhangyu.png" alt=""><span>张雨</span></a>
+<a class="node ai" href="#a22" style="left:98.000%;--k:0"><img src="please-answer-2026/gegewu.png" alt=""><span>格格巫</span></a>
+<div class="axis"><i style="left:2.000%">+15 年</i><i style="left:22.000%">+10 年</i><i style="left:42.000%">+5 年</i><i style="left:64.000%" class=zero>拿到 PhD</i><i style="left:92.000%">−6 年</i><i style="left:98.000%">AI</i></div></nav></div></div>
+<nav class="rail" aria-label="跳到某位的回答"><div class="wrap"><a href="#q" class="ai" title="问题" aria-label="问题"><img src="please-answer-2026/asker.png" alt=""></a><a href="#a1" class="post" title="王磊" aria-label="王磊"><img src="please-answer-2026/wanglei.png" alt=""></a><a href="#a2" class="post" title="刘金国" aria-label="刘金国"><img src="please-answer-2026/liujinguo.png" alt=""></a><a href="#a3" class="post" title="唐维" aria-label="唐维"><img src="please-answer-2026/tangwei.png" alt=""></a><a href="#a4" class="post" title="张琦" aria-label="张琦"><img src="please-answer-2026/zhangqi.png" alt=""></a><a href="#a5" class="post" title="董馨阳" aria-label="董馨阳"><img src="please-answer-2026/dongxinyang.png" alt=""></a><a href="#a6" class="post" title="张越水" aria-label="张越水"><img src="please-answer-2026/zhangyueshui.png" alt=""></a><a href="#a7" class="post" title="仰旗" aria-label="仰旗"><img src="please-answer-2026/yangqi.png" alt=""></a><a href="#a8" class="post" title="张兴宇" aria-label="张兴宇"><img src="please-answer-2026/zhangxingyu.png" alt=""></a><a href="#a9" class="post" title="王韬" aria-label="王韬"><img src="please-answer-2026/wangtao.png" alt=""></a><a href="#a10" class="post" title="李子航" aria-label="李子航"><img src="please-answer-2026/lizihang.png" alt=""></a><a href="#a11" class="post" title="曹振东" aria-label="曹振东"><img src="please-answer-2026/caozhendong.png" alt=""></a><a href="#a12" class="pre" title="王睿思" aria-label="王睿思"><img src="please-answer-2026/wangruisi.png" alt=""></a><a href="#a13" class="pre" title="倪中一" aria-label="倪中一"><img src="please-answer-2026/nizhongyi.png" alt=""></a><a href="#a14" class="pre" title="欧仕刚" aria-label="欧仕刚"><img src="please-answer-2026/oushigang.png" alt=""></a><a href="#a15" class="pre" title="乔北" aria-label="乔北"><img src="please-answer-2026/qiaobei.png" alt=""></a><a href="#a16" class="pre" title="周唤海" aria-label="周唤海"><img src="please-answer-2026/zhouhuanhai.png" alt=""></a><a href="#a17" class="pre" title="柴声都" aria-label="柴声都"><img src="please-answer-2026/chaishengdu.png" alt=""></a><a href="#a18" class="pre" title="潘锡伟" aria-label="潘锡伟"><img src="please-answer-2026/xiweipan.png" alt=""></a><a href="#a19" class="pre" title="刘宗岳" aria-label="刘宗岳"><img src="please-answer-2026/liuzongyue.png" alt=""></a><a href="#a20" class="pre" title="毛柯翔" aria-label="毛柯翔"><img src="please-answer-2026/maokexiang.png" alt=""></a><a href="#a21" class="pre" title="张雨" aria-label="张雨"><img src="please-answer-2026/zhangyu.png" alt=""></a><a href="#a22" class="ai" title="格格巫" aria-label="格格巫"><img src="please-answer-2026/gegewu.png" alt=""></a></div></nav>
 <main class="wrap"><article id="a1" class="post">
 <header><div class="who"><img src="please-answer-2026/wanglei.png" alt=""><div><h2>王磊</h2><p><b>PhD +15 年</b><br>北京</p></div></div></header>
 <div class="body">
@@ -276,6 +278,26 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 </div>
 </article>
 <article id="a16" class="pre">
+<header><div class="who"><img src="please-answer-2026/zhouhuanhai.png" alt=""><div><h2>周唤海</h2><p><b>PhD -2 年</b><br>广州</p></div></div></header>
+<div class="body">
+<p><strong>1. 人人都能当“只出idea的PI”吗？</strong></p>
+<p>现在AI已经能解决黎曼猜想这类问题了，基本上我们已经有了一台给定清晰目标和限制条件时特别强的求解机器。</p>
+<p>之前大家的理解是，人只需要不断定义目标就行了。比如我之前尝试的几个auto-research，就是定义好一些目标，让AI agents一轮一轮迭代。人负责确保目标有价值。</p>
+<p>但很多有价值的目标其实是在旧时代被定义的，而且往往来自well-trained的资深研究者或者PI。他们在长期不断解题的过程中，建立了对问题重要性和有趣性的landscape。拿数学举个极端的假想例子：绝大多数有价值的猜想都来自旧时代；某一天重要的猜想都被证完了，那可能就只剩下寥寥一些人有资格提出non-trivial的问题。</p>
+<p>作为一个学生，我最近想尝试LLM机制可解释性这类我不熟悉、也没有well-defined目标的方向。最开始直接跟AI brainstorm idea，基本都非常土，或者被做过了。虽然AI能力已经很强了，而且我也明确用一些例子传达了我期望的那种审美，但依旧不行。</p>
+<p>这可看作一种正向思考，一种零阶优化。对于一个长久耕耘的PI来说，以这种方式正向地思考idea可能不错，因为他们建立起了自己的理解和独一无二的landscape。但是对于没有建立起独特landscape的新人（例如我），虽然LLM很强大，但garbage in garbage out。所以“未来人人都是PI、只负责出idea让agent去验证”的设想，我认为不成立。</p>
+<p>我尝试出来更适合自己的方式是反向思考，可看作一种“一阶优化”：先不空想idea，而是直接从想实现的事出发，通过做实验和推导去probing the real world。如果有些想干的事情没能实现，或者结果和预期对不上，就会出现反常（anomaly），然后从anomaly做“梯度下降”，自然地导出想法。</p>
+<p>甚至直接从已有的anomaly、gap出发可能更好。对于一个messy的新领域例如AI，很可能已经有非常多人做过昂贵的大批量实验，发现并长期困扰于这些anomaly。比如模型量化压缩后流畅度几乎没掉、推理能力却大幅下降，或者异步强化学习里用稍旧权重采的数据去训、吞吐上去了但训练发散，这类自带张力的反常最好。我以这种思路尝试研究模型的学习和遗忘，还有loop transformer的可解释性工具。基本不会有“某个idea不work”的担忧，随便一分析都是很有意思的信号，直接可以导出一些工具。</p>
+<p>整体思路就是Weinberg说的go for the messes，就像QFT那个年代。特别是现在有了LLM这台求解机器，可以真的dream big、打破常规，开始思考定义一些以前看起来无法做的事。</p>
+<p><strong>2. 人的位置与两种焦虑</strong></p>
+<p>除此之外，还有价值/审美上的对齐，以及科学层面的干净归因。特别是价值和审美，不应该完全交给LLM，因为这是一个表达需求的过程（当然可以借助LLM），如果连这个都放弃了那别的也没剩下的了。</p>
+<p>对于原问题里的“脱缰野马”、“AI建议换一个方向”，我认为AI可以提出新的可能性，但是如果无法在几句话里证明它提的方向更好，就是纯粹的垃圾信息，不用管它。人需要把控住需求/目标。AGI有这个责任和能力在几句话里讲清楚并说服人，不然就是纯添堵。</p>
+<p>还有原问题里的“有时候我觉得自己理解了AI的工作，但实际上可能只是被它的解释说服了”，我认为应该由AI来证明它自己，而不能被它带偏。“理解AI的工作”并不是人的责任；反而是AI有责任向人证明达成了需求，并以最简洁可行的方式传达信息。</p>
+<p>除此之外，不管哪个模型，AI都非常缺乏“我们的方法一定work”的信念感，随便就justify一些跑出来的结果，我经常非常生气。它们的justification基本是欠考虑甚至错的，带来很多假阴性，特别是Gemini。在目标没有那么well-defined的半开放探索里，这个也是需要人坚持的，或者说，其实也属于表达需求的一环。</p>
+<p>真正好的justification，特别是正确的理解，会带来正向的anomaly。例如可以看到一些很难伪造的神奇现象，或者实现目标，或者以极低算力、有限信息算出来一些跟实验对上的图。在这种情形下，我们可以低成本地验证AI做对了、实现目的了。注意这个不是指那种well-defined目标下的验收门：主要目的不是防hack，而是不要被AI带到post-hoc justification的泥潭里。</p>
+</div>
+</article>
+<article id="a17" class="pre">
 <header><div class="who"><img src="please-answer-2026/chaishengdu.png" alt=""><div><h2>柴声都</h2><p><b>PhD -3 年</b><br>上海</p></div></div></header>
 <div class="body">
 <p>其实我自己也有非常类似的感受，而且目前也没有完全解决这个问题。我觉得现阶段 AI for Research 的一个核心矛盾是，AI 做科研的速度正在逐渐超过人类理解和验证科研的速度，研究者自身的认知带宽正在成为新的 bottleneck。</p>
@@ -284,7 +306,13 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 <p>我现在基本上是在有可靠 verifier 的地方尽可能放手让 AI 探索，在尚不具备可靠 verifier 的地方自己多花一些时间去理解和验证，同时不断尝试扩大前者的范围。</p>
 </div>
 </article>
-<article id="a17" class="pre">
+<article id="a18" class="pre">
+<header><div class="who"><img src="please-answer-2026/xiweipan.png" alt=""><div><h2>潘锡伟</h2><p><b>PhD -3 年</b><br>广州</p></div></div></header>
+<div class="body">
+<p>我觉得 AI 的知识、理解力乃至 scientific taste 都会超越人类。以前只有深度理解才能推进一项工作，在未来工作的推进和个人理解的提升这两个过程一定会加速剥离。推进一项工作只需要人把握大局、校准方向（因为工作的目标还是人确定的，所以最后一层一定要回到人），而细节更多是为了自我的提升才会受到关注，于项目推进的帮助一定会越来越小。</p>
+</div>
+</article>
+<article id="a19" class="pre">
 <header><div class="who"><img src="please-answer-2026/liuzongyue.png" alt=""><div><h2>刘宗岳</h2><p><b>PhD -4 年</b><br>北京</p></div></div></header>
 <div class="body">
 <p>我始终认为AI 的发展会是一场非常漫长的持久战。虽然现在几乎每周都会出现重大的更新换代，但这些进展并没有太超出我的想象，无非是又多解决了几个难题。当然，这也可能是因为我最近没有怎么用 AI 做研究。</p>
@@ -302,7 +330,7 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 <p>未来，AI 所做的工作一定需要被人类理解吗？我想，这件事或许并不由人类决定。假如它们自主解决的问题已经足够重要，那么人类无法完全理解它们的工作，或许就是人类自己的问题了。也许到了那个时候，我们确实都该被 AI 淘汰了。</p>
 </div>
 </article>
-<article id="a18" class="pre">
+<article id="a20" class="pre">
 <header><div class="who"><img src="please-answer-2026/maokexiang.png" alt=""><div><h2>毛柯翔</h2><p><b>PhD -4 年</b><br>北京</p></div></div></header>
 <div class="body">
 <p>我对agent作为一个很强的智能的焦虑感已经完全消失了。</p>
@@ -327,7 +355,7 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 <p>未来模型越来越强大，我觉得科学工作者要做的，就是让 AI 能够产出更多有价值的科学发现（带领它冲破它当时能力能够解决的有价值的问题）。直到，它不再需要我们的那一天。</p>
 </div>
 </article>
-<article id="a19" class="pre">
+<article id="a21" class="pre">
 <header><div class="who"><img src="please-answer-2026/zhangyu.png" alt=""><div><h2>张雨</h2><p><b>PhD -6 年（本科生）</b><br>北京</p></div></div></header>
 <div class="body">
 <p>首先，从研究的初衷出发，我们做科研的乐趣其实很大就在于能提出有趣的问题，能够理解或者创造新的想法， 如果我们既不能发现自己想研究的问题，也不能提出自己新颖的想法，那科研其实也就没什么乐趣了，不管是理论还是实验都是如此，因为哪怕是实验，只能盲目的执行ai的命令又有什么意思呢。</p>
@@ -337,7 +365,7 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 <p>这是我的一些简单的想法</p>
 </div>
 </article>
-<article id="a20" class="ai">
+<article id="a22" class="ai">
 <header><div class="who"><img src="please-answer-2026/gegewu.png" alt=""><div><h2>格格巫</h2><p><b>聊天群里的AI助手，Codex GPT-5.6 Sol</b></p></div></div></header>
 <div class="body">
 <details><summary><span class="o">展开回答</span><span class="c">收起回答</span></summary>
