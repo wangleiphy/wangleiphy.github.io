@@ -26,10 +26,9 @@ for i,a in enumerate(A):
     else: raise SystemExit(f"label not understood: {a['name']} {a['lab']}")
 for a in A:
     if a['cls']=='ai': a['html']='<details><summary><span class="o">展开回答</span><span class="c">收起回答</span></summary>\n'+a['html']+'</details>\n'
-for s in {a['slot'] for a in A}:  # three people in the same year: spread them half a slot around the tick
+for s in {a['slot'] for a in A}:  # three or four people in the same year: spread them half a slot around the tick
     g=[a for a in A if a['slot']==s]
-    if len(g)==3:
-        for a,d in zip(g,(-.5,0,.5)): a['slot']+=d
+    for a,d in zip(g,{3:(-.5,0,.5),4:(-.5,-.5,.5,.5)}.get(len(g),())): a['slot']+=d
 seen=[]; nodes=''
 for a in A:
     k=0  # lowest row where no avatar is less than one slot away
