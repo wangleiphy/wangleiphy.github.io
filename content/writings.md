@@ -2,6 +2,8 @@
 
 ## 2026
 
+- **[请回答2026](content/blog-posts/please-answer-2026.html)**
+  December 2026
 - **[Three Rules Died. The Loop Lives.](teaching-post.html?p=software-engineering-agents)**
   December 2026
 - **[Twelve Years in 36,000 Slides](teaching-post.html?p=slide-archaeology)**

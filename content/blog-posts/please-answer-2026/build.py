@@ -113,4 +113,5 @@ page=f'''<!DOCTYPE html>
 <main class="wrap">{arts}</main>
 <div class="wrap"><footer>PhD 后面的数字：正数是拿到 PhD 后的年数，负数是距离拿到 PhD 的年数。</footer></div>
 <script>{JS}</script></body></html>'''
+page=page.replace('<a href="http','<a target="_blank" rel="noopener" href="http')  # links to other pages open in a new tab
 open(f'{BASE}/{N}.html','w').write(page); print('wrote',len(A),'answers',len(page))
