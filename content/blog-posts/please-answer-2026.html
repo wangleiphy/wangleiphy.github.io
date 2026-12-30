@@ -22,18 +22,18 @@ h1 span{display:inline-block}h1{margin:0;text-align:center;text-wrap:balance;fon
 .axis{position:absolute;left:0;right:0;bottom:44px;height:2px;background:var(--ink)}.axis i{position:absolute;top:8px;transform:translateX(-50%);font-style:normal;font-size:14px;line-height:22px;color:var(--mut);white-space:nowrap}
 .axis i::before{content:"";position:absolute;left:50%;top:-13px;width:2px;height:10px;background:var(--ink)}.axis .zero{color:var(--ink);font-weight:600}
 .rail{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:32px}
-.rail .wrap{display:flex;gap:10px;justify-content:center;padding-top:10px;padding-bottom:10px;overflow-x:auto}
+.rail .wrap{display:flex;gap:6px;justify-content:safe center;padding-top:10px;padding-bottom:10px;overflow-x:auto}
 .rail a{flex:none;border-radius:50%;border:3px solid transparent;line-height:0;opacity:.5;transition:opacity .2s}.rail a:hover,.rail a.on{opacity:1}.rail a.on{border-color:var(--c)}.rail img{width:32px;height:32px;border-radius:50%;object-fit:cover}
 article{display:grid;grid-template-columns:280px minmax(0,1fr);gap:64px;padding:80px 0;border-bottom:1px solid var(--line);scroll-margin-top:58px}
 article:last-of-type{border:0}article header{position:sticky;top:92px;align-self:start}
 .who{display:flex;gap:16px;align-items:center}.who img{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--panel)}
-h2{margin:0;font-size:24px;line-height:1.4}.who p{margin:2px 0 0;font-size:14px;line-height:1.6;color:var(--mut)}.who b{color:var(--c);font-size:17px}
+h2{margin:0;font-size:24px;line-height:1.4}h2 a{color:inherit;text-decoration:underline;text-decoration-color:var(--c);text-decoration-thickness:2px;text-underline-offset:6px}h2 a:hover{color:var(--c)}.who p{margin:2px 0 0;font-size:14px;line-height:1.6;color:var(--mut)}.who b{color:var(--c);font-size:17px}
 .body{max-width:37em}.body>p{margin:0 0 1.25em}.body>:last-child{margin-bottom:0}.body .add{margin-top:2em;padding-top:1.2em;border-top:1px dashed var(--mut)}.body>:first-child{margin-top:0}
 blockquote{margin:2em 0 1em;padding:16px 22px;background:var(--panel);border-radius:4px;color:var(--mut)}blockquote p{margin:0}
 .body ul,.body ol{padding-left:1.5em;margin:0 0 1.1em}.body li{margin-bottom:.7em;padding-left:.3em}.body li p{margin:0}details p{margin:0 0 1.25em}details p:last-child{margin-bottom:0}summary{cursor:pointer;width:fit-content;padding:6px 0;color:var(--c);font-weight:600;text-align:left}details[open] summary{margin-bottom:.8em}details[open] .o,details:not([open]) .c{display:none}.body li::marker{color:var(--c);font-weight:600}.body a{color:var(--c);word-break:break-all}
 footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid var(--ink)}
 :focus-visible{outline:3px solid var(--post);outline-offset:3px}
-@media(max-width:820px){.wrap{padding:0 20px}.top{padding-top:40px}.ask{padding:24px 20px}.intro{padding:0}body{font-size:17px}.intro,.ask,.body{text-align:left}article{grid-template-columns:minmax(0,1fr);gap:28px;padding:52px 0}article header{position:static;display:flex;justify-content:space-between;align-items:center;gap:12px}.rail .wrap{justify-content:flex-start;scrollbar-width:none}.rail .wrap::-webkit-scrollbar{display:none}
+@media(max-width:820px){.wrap{padding:0 20px}.top{padding-top:40px}.ask{padding:24px 20px}.intro{padding:0}body{font-size:17px}.intro,.ask,.body{text-align:left}article{grid-template-columns:minmax(0,1fr);gap:28px;padding:52px 0}article header{position:static;display:flex;justify-content:space-between;align-items:center;gap:12px}.rail .wrap{gap:10px;justify-content:flex-start;scrollbar-width:none}.rail .wrap::-webkit-scrollbar{display:none}
 .asker,.scroll{display:none}.who img{width:60px;height:60px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.rail{display:none}article header{position:static}}
@@ -78,7 +78,7 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 <div class="axis"><i style="left:1.961%">+15 年</i><i style="left:21.569%">+10 年</i><i style="left:41.176%">+5 年</i><i style="left:62.745%" class=zero>拿到 PhD</i><i style="left:94.118%">−6 年</i><i style="left:98.039%">AI</i></div></nav></div></div>
 <nav class="rail" aria-label="跳到某位的回答"><div class="wrap"><a href="#q" class="ai" title="问题" aria-label="问题"><img src="please-answer-2026/asker.png" alt=""></a><a href="#a1" class="post" title="王磊" aria-label="王磊"><img src="please-answer-2026/wanglei.png" alt=""></a><a href="#a2" class="post" title="刘金国" aria-label="刘金国"><img src="please-answer-2026/liujinguo.png" alt=""></a><a href="#a3" class="post" title="唐维" aria-label="唐维"><img src="please-answer-2026/tangwei.png" alt=""></a><a href="#a4" class="post" title="张琦" aria-label="张琦"><img src="please-answer-2026/zhangqi.png" alt=""></a><a href="#a5" class="post" title="董馨阳" aria-label="董馨阳"><img src="please-answer-2026/dongxinyang.png" alt=""></a><a href="#a6" class="post" title="张越水" aria-label="张越水"><img src="please-answer-2026/zhangyueshui.png" alt=""></a><a href="#a7" class="post" title="仰旗" aria-label="仰旗"><img src="please-answer-2026/yangqi.png" alt=""></a><a href="#a8" class="post" title="张兴宇" aria-label="张兴宇"><img src="please-answer-2026/zhangxingyu.png" alt=""></a><a href="#a9" class="post" title="王韬" aria-label="王韬"><img src="please-answer-2026/wangtao.png" alt=""></a><a href="#a10" class="post" title="李子航" aria-label="李子航"><img src="please-answer-2026/lizihang.png" alt=""></a><a href="#a11" class="post" title="曹振东" aria-label="曹振东"><img src="please-answer-2026/caozhendong.png" alt=""></a><a href="#a12" class="pre" title="王睿思" aria-label="王睿思"><img src="please-answer-2026/wangruisi.png" alt=""></a><a href="#a13" class="pre" title="倪中一" aria-label="倪中一"><img src="please-answer-2026/nizhongyi.png" alt=""></a><a href="#a14" class="pre" title="欧仕刚" aria-label="欧仕刚"><img src="please-answer-2026/oushigang.png" alt=""></a><a href="#a15" class="pre" title="乔北" aria-label="乔北"><img src="please-answer-2026/qiaobei.png" alt=""></a><a href="#a16" class="pre" title="周唤海" aria-label="周唤海"><img src="please-answer-2026/zhouhuanhai.png" alt=""></a><a href="#a17" class="pre" title="郑隆立" aria-label="郑隆立"><img src="please-answer-2026/zhenglongli.png" alt=""></a><a href="#a18" class="pre" title="柴声都" aria-label="柴声都"><img src="please-answer-2026/chaishengdu.png" alt=""></a><a href="#a19" class="pre" title="潘锡伟" aria-label="潘锡伟"><img src="please-answer-2026/xiweipan.png" alt=""></a><a href="#a20" class="pre" title="焦源" aria-label="焦源"><img src="please-answer-2026/jiaoyuan.png" alt=""></a><a href="#a21" class="pre" title="刘宗岳" aria-label="刘宗岳"><img src="please-answer-2026/liuzongyue.png" alt=""></a><a href="#a22" class="pre" title="毛柯翔" aria-label="毛柯翔"><img src="please-answer-2026/maokexiang.png" alt=""></a><a href="#a23" class="pre" title="张雨" aria-label="张雨"><img src="please-answer-2026/zhangyu.png" alt=""></a><a href="#a24" class="ai" title="格格巫" aria-label="格格巫"><img src="please-answer-2026/gegewu.png" alt=""></a></div></nav>
 <main class="wrap"><article id="a1" class="post">
-<header><div class="who"><img src="please-answer-2026/wanglei.png" alt=""><div><h2>王磊</h2><p><b>PhD +15 年</b><br>北京</p></div></div></header>
+<header><div class="who"><img src="please-answer-2026/wanglei.png" alt=""><div><h2><a target="_blank" rel="noopener" href="https://wangleiphy.github.io/" title="王磊的网站">王磊</a></h2><p><b>PhD +15 年</b><br>北京</p></div></div></header>
 <div class="body">
 <p>你好！你描述的困惑我感同身受。对我而言这样的感受也就是7月底我们办quantum harness活动的时候开始的。我认为这是AI能力变强自然产生的结果，有人说我们现在和AI一起研究就是在“骑龙”。我自己和组里的同学一直也都在适应这种变化，最近几个月也在密切地切磋讨论中。</p>
 <p>目前的结论指向：人的关注点应放在提出有现实意义的问题，并设计不容易被hack的评估和验证方案上。 在研究过程中哪怕目前非常非常厉害的AI还是容易犯没有大局观，过度利用特定问题的结构，给出的解决方案不能够泛化等方向性错误，所以人的理解反思还是有必要的。</p>
@@ -87,7 +87,7 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 </div>
 </article>
 <article id="a2" class="post">
-<header><div class="who"><img src="please-answer-2026/liujinguo.png" alt=""><div><h2>刘金国</h2><p><b>PhD +9 年</b><br>广州</p></div></div></header>
+<header><div class="who"><img src="please-answer-2026/liujinguo.png" alt=""><div><h2><a target="_blank" rel="noopener" href="https://www.jinguo-group.science/" title="刘金国的网站">刘金国</a></h2><p><b>PhD +9 年</b><br>广州</p></div></div></header>
 <div class="body">
 <p>深有同感。理解很重要，我有段时间看不过来AI生成的回复就放弃理解了，但我现在能享受理解；且我越来越意识到真正的理解是AI做不到的，绝对无法替代的。我有两个观点：</p>
 <ol>
@@ -102,7 +102,7 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 </div>
 </article>
 <article id="a3" class="post">
-<header><div class="who"><img src="please-answer-2026/tangwei.png" alt=""><div><h2>唐维</h2><p><b>PhD +5 年</b><br>新加坡</p></div></div></header>
+<header><div class="who"><img src="please-answer-2026/tangwei.png" alt=""><div><h2><a target="_blank" rel="noopener" href="https://tangwei94.github.io/" title="唐维的网站">唐维</a></h2><p><b>PhD +5 年</b><br>新加坡</p></div></div></header>
 <div class="body">
 <blockquote>
 <p>一方面有人在说「harness is dead」，另一方面又有人在搭建越来越复杂的 harness，试图训练出一个 Super PI agent。</p>
@@ -132,7 +132,7 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 </div>
 </article>
 <article id="a4" class="post">
-<header><div class="who"><img src="please-answer-2026/zhangqi.png" alt=""><div><h2>张琦</h2><p><b>PhD +4 年</b><br>北京</p></div></div></header>
+<header><div class="who"><img src="please-answer-2026/zhangqi.png" alt=""><div><h2><a target="_blank" rel="noopener" href="https://zhangqi94.github.io/" title="张琦的网站">张琦</a></h2><p><b>PhD +4 年</b><br>北京</p></div></div></header>
 <div class="body">
 <p>我最近也尝试了不少用 agent 来做 research，说几点自己的感受。</p>
 <ol>
@@ -176,7 +176,7 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 </div>
 </article>
 <article id="a7" class="post">
-<header><div class="who"><img src="please-answer-2026/yangqi.png" alt=""><div><h2>仰旗</h2><p><b>PhD +2 年</b><br>阿姆斯特丹</p></div></div></header>
+<header><div class="who"><img src="please-answer-2026/yangqi.png" alt=""><div><h2><a target="_blank" rel="noopener" href="https://qiyang-ustc.github.io/" title="仰旗的网站">仰旗</a></h2><p><b>PhD +2 年</b><br>阿姆斯特丹</p></div></div></header>
 <div class="body">
 <p>我认为在今天，不用 AI 做科研肯定会落后于别人。但是否会逐渐失去对 AI 的掌握，则更多取决于提的问题本身、对 AI 的理解和用法，以及个人的努力，而非模型本身。</p>
 <p>关于问题本身，不妨假设倘若真有一天，AI 的智慧和解题能力远远超过人类。人类与 AI 的对话变得如同孩童可以随意向神明提问，那是否真的意味着人类的提问失去了意义，或者所有知识真正对人类变得完全透明？</p>
@@ -243,7 +243,7 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 </div>
 </article>
 <article id="a13" class="pre">
-<header><div class="who"><img src="please-answer-2026/nizhongyi.png" alt=""><div><h2>倪中一</h2><p><b>PhD -1 年</b><br>广州</p></div></div></header>
+<header><div class="who"><img src="please-answer-2026/nizhongyi.png" alt=""><div><h2><a target="_blank" rel="noopener" href="https://nzy1997.github.io/" title="倪中一的网站">倪中一</a></h2><p><b>PhD -1 年</b><br>广州</p></div></div></header>
 <div class="body">
 <p>关于“怕落后”和“失控感”：面对“不用得足够激进就会落后”的焦虑，我觉得反而更值得警惕的是 AI 在潜移默化中对人本身的改变和塑造。从技术哲学的角度看，工具从来不是中性的——我们以为自己是在用 AI 加速科研，但在高强度使用的过程中，它也在反过来重塑我们的思维方式、注意力甚至科研直觉。如果你一味被“怕落后”推着走，任由它带着你的节奏狂奔，人很容易在不知不觉中从“主导思考的研究者”，退化成“被 AI 推着走的审批员”。相比落后于工具，丢掉自己的主体性其实更值得警觉。</p>
 <p>至于失去掌控感到恐惧，我觉得完全不用恐慌，这种感受太正常了。它跑得比人消化得快本来就是事实，接受这种节奏差，守住自己的独立判断就够了。</p>
@@ -252,7 +252,7 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 </div>
 </article>
 <article id="a14" class="pre">
-<header><div class="who"><img src="please-answer-2026/oushigang.png" alt=""><div><h2>欧仕刚</h2><p><b>PhD -2 年</b><br>北京</p></div></div></header>
+<header><div class="who"><img src="please-answer-2026/oushigang.png" alt=""><div><h2><a target="_blank" rel="noopener" href="https://osgood001.github.io/" title="欧仕刚的网站">欧仕刚</a></h2><p><b>PhD -2 年</b><br>北京</p></div></div></header>
 <div class="body">
 <blockquote>
 <p>“您觉得随着 model 能力的进一步增强，未来科学家应该摆在什么地位?比如每个人都是PI，只出产idea，让手下的agent去验证吗?”</p>
@@ -300,7 +300,7 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 </div>
 </article>
 <article id="a17" class="pre">
-<header><div class="who"><img src="please-answer-2026/zhenglongli.png" alt=""><div><h2>郑隆立</h2><p><b>PhD -2 年</b><br>广州</p></div></div></header>
+<header><div class="who"><img src="please-answer-2026/zhenglongli.png" alt=""><div><h2><a target="_blank" rel="noopener" href="https://br0kensmi1e.github.io/" title="郑隆立的网站">郑隆立</a></h2><p><b>PhD -2 年</b><br>广州</p></div></div></header>
 <div class="body">
 <p>我最近最有感的一点：理解不了，很多时候不是脑子跟不上，而是现在我手里的这个说法，本身就没法判断对错。前阵子 agent 给我讲它设计的架构，我看完就是“判断不出来对不对”：每个字都懂，但不知道在哪儿能说“不对”。它后来说，写不出“改了这个会怎样”的东西，就只是被命名了，还没被设计出来。我觉得挺对：如果我说不出“它对的话我该看到什么”，那“懂了”大概就是被说服了。</p>
 <p>所以我现在会问：如果这是真的，该看到什么数？能不能自己算个极限情形、跑个 baseline？跟谁比？答不出来就先不算懂。有一次它说一个方案比 baseline 便宜六个数量级，解释也很顺；我硬当它是错的去查，结果真有问题：两边在算不同的任务。改对之后，差距只剩 4.8%。</p>
@@ -323,14 +323,14 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 </div>
 </article>
 <article id="a20" class="pre">
-<header><div class="who"><img src="please-answer-2026/jiaoyuan.png" alt=""><div><h2>焦源</h2><p><b>PhD -3 年</b><br>北京</p></div></div></header>
+<header><div class="who"><img src="please-answer-2026/jiaoyuan.png" alt=""><div><h2><a target="_blank" rel="noopener" href="https://stokes-dot.github.io/Yuan-Jiao/" title="焦源的网站">焦源</a></h2><p><b>PhD -3 年</b><br>北京</p></div></div></header>
 <div class="body">
 <p>前两天刚好去深圳开会，发现不少同行多多少少都有些相同的焦虑。单从利用AI搞科研这个事情上来讲，我应该也算是比较激进的，近三到四个月在GPT上又烧掉了400亿token，完整地搞了一波电子结构软件的开发（当然，我不是许愿学派的信徒）。</p>
 <p>就我个人co-ai式的科研经历来看，在GradSCF（这是什么不重要，你就当它是一个电子结构计算软件）的开发中，其实有海量的理论知识我并没有深入研究，多参考态中的GUGA理论、GW的准粒子能谱求根细节之类的，但是这似乎并没有妨碍我把这两个模块做出来，甚至在一些算法上作出了一些创新。</p>
 <p>所以我觉得，前AI时代我们需要掌握的知识和技能或许有大量的冗余。我把这段话讲给和我一起开发GradSCF的GPT听，它倒是提醒了我一个隐藏变量，我在GUGA上可能确实是个初学者，但是在电子结构理论以及判断计算结果是否合理这些方面，早就不是初学者了（写到这里我突然也有了这位同学的疑惑，我是不是又被GPT说服了，哈哈，当然这种判断的直觉也来源于一年多co-ai式科研的经验，所以我才会有知识冗余的看法）。</p>
 <p>至于以后是不是每个人都可以当PI，只出idea，让手下的agent去验证，其实我蛮好奇这个idea是怎么来的。就我个人而言，和ai一起死磕上一轮研究中没搞明白的物理问题，很多时候恰恰就是我产生下一个idea的过程，我更愿意去处理一些idea层面的事情，而将technique层面的事情交给ai。</p>
 <p>那么ai已经做完了后面几轮研究，我为什么一定要赶上它呢？我想这种焦虑很大程度上来源于整个学术体系对人的异化，从研究生到老师都需要不断作出科研产出来证明自己的价值。我们花了这么大的力气研究如何使用ai节约劳动时间，最后能不能允许我自己支配一下这些时间，凭着自己的好奇心去研究一些我觉得有意思的问题呢？我想，研究最后会回到出于人对自然的好奇上。</p>
-<p>相关的知乎问答“<a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2108213053598741057/answer/2121645654120326023">AI攻陷黎曼猜想后，作为理论物理或者计算物理领域的研究者，我们的科研范式会有多大变化</a>”</p>
+<p>相关知乎问答“<a target="_blank" rel="noopener" href="https://www.zhihu.com/question/2108213053598741057/answer/2121645654120326023">AI攻陷黎曼猜想后，作为理论物理或者计算物理领域的研究者，我们的科研范式会有多大变化</a>”</p>
 </div>
 </article>
 <article id="a21" class="pre">

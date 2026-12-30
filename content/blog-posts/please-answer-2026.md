@@ -22,7 +22,7 @@
 
 感谢您的时间！
 
-## <img src="please-answer-2026/wanglei.png" width="40" height="40" alt=""> 王磊（PhD +15 年，北京）
+## <img src="please-answer-2026/wanglei.png" width="40" height="40" alt=""> [王磊](https://wangleiphy.github.io/)（PhD +15 年，北京）
 
 你好！你描述的困惑我感同身受。对我而言这样的感受也就是7月底我们办quantum harness活动的时候开始的。我认为这是AI能力变强自然产生的结果，有人说我们现在和AI一起研究就是在“骑龙”。我自己和组里的同学一直也都在适应这种变化，最近几个月也在密切地切磋讨论中。
 
@@ -32,7 +32,7 @@
 
 最后，我自己还在试图对于AI autoresearch的过程形成一个科学的理解（token space sampling）从而更好地驾驭它， 一些不成熟的想法记录在我的报告slides中https://wangleiphy.github.io/talks.html 希望有用！
 
-## <img src="please-answer-2026/liujinguo.png" width="40" height="40" alt=""> 刘金国（PhD +9 年，广州）
+## <img src="please-answer-2026/liujinguo.png" width="40" height="40" alt=""> [刘金国](https://www.jinguo-group.science/)（PhD +9 年，广州）
 
 深有同感。理解很重要，我有段时间看不过来AI生成的回复就放弃理解了，但我现在能享受理解；且我越来越意识到真正的理解是AI做不到的，绝对无法替代的。我有两个观点：
 
@@ -42,7 +42,7 @@
 
 总结，AI真正赋予我们的能力是“理解前就行动” - 一种近乎预知未来的能力。仅仅当我们有个好的构想，就可以实现出来看到效果，简直太酷了。人类也得加油理解这些结果，我的答案很简单，就是利用AI加速学习，通过Interactive learning，人类的学习速度也可以是非常炸裂的。
 
-## <img src="please-answer-2026/tangwei.png" width="40" height="40" alt=""> 唐维（PhD +5 年，新加坡）
+## <img src="please-answer-2026/tangwei.png" width="40" height="40" alt=""> [唐维](https://tangwei94.github.io/)（PhD +5 年，新加坡）
 
 > 一方面有人在说「harness is dead」，另一方面又有人在搭建越来越复杂的 harness，试图训练出一个 Super PI agent。
 
@@ -74,7 +74,7 @@
 
 （后续补充）我这几天也在想我自己的工作方式是不是其实限制了ai的创造力，然后是不是应该在合适的地方让ai多一些自主探索的空间。。但是还没有结论，可能以后可以多试试
 
-## <img src="please-answer-2026/zhangqi.png" width="40" height="40" alt=""> 张琦（PhD +4 年，北京）
+## <img src="please-answer-2026/zhangqi.png" width="40" height="40" alt=""> [张琦](https://zhangqi94.github.io/)（PhD +4 年，北京）
 
 我最近也尝试了不少用 agent 来做 research，说几点自己的感受。
 
@@ -114,7 +114,7 @@
 
 （后续补充）感觉在AI 帮助下，人的进步也很快，但之前non-trivial 的工作现在看好多都trivial 了，需要重新定义什么是好的工作。。。
 
-## <img src="please-answer-2026/yangqi.png" width="40" height="40" alt=""> 仰旗（PhD +2 年，阿姆斯特丹）
+## <img src="please-answer-2026/yangqi.png" width="40" height="40" alt=""> [仰旗](https://qiyang-ustc.github.io/)（PhD +2 年，阿姆斯特丹）
 
 我认为在今天，不用 AI 做科研肯定会落后于别人。但是否会逐渐失去对 AI 的掌握，则更多取决于提的问题本身、对 AI 的理解和用法，以及个人的努力，而非模型本身。
 
@@ -189,7 +189,7 @@ Harness依然重要，比如Gemini会被自己的乐观带偏，一直处在幻�
 
 从这个意义上说，未来的科学家绝不会退化为只出 idea、把验证交给 agent 的 PI。拓宽人类认知边界的使命并没有改变：放任系统持续熵增终将滑向热寂，唯有持续的负熵输入，才能带领我们前往 infinity and beyond。
 
-## <img src="please-answer-2026/nizhongyi.png" width="40" height="40" alt=""> 倪中一（PhD -1 年，广州）
+## <img src="please-answer-2026/nizhongyi.png" width="40" height="40" alt=""> [倪中一](https://nzy1997.github.io/)（PhD -1 年，广州）
 
 关于“怕落后”和“失控感”：面对“不用得足够激进就会落后”的焦虑，我觉得反而更值得警惕的是 AI 在潜移默化中对人本身的改变和塑造。从技术哲学的角度看，工具从来不是中性的——我们以为自己是在用 AI 加速科研，但在高强度使用的过程中，它也在反过来重塑我们的思维方式、注意力甚至科研直觉。如果你一味被“怕落后”推着走，任由它带着你的节奏狂奔，人很容易在不知不觉中从“主导思考的研究者”，退化成“被 AI 推着走的审批员”。相比落后于工具，丢掉自己的主体性其实更值得警觉。
 
@@ -199,7 +199,7 @@ Harness依然重要，比如Gemini会被自己的乐观带偏，一直处在幻�
 
 关于未来科学家的定位：我觉得不必把科学家的角色框死在“只出 idea、让 agent 验证”这样的模式里。核心还是看目标——科研最终是要对人类有益的，至于人和 AI 具体怎么分工，怎么配合得好就怎么来。当然，这里有个前提，就是“对人类是否有益”的判断权依然掌握在人类自己手里（不然那个未来就有点太遥远了，甚至像人类被 AI 圈养了一样）。在这个前提下，只要人类判断一件事是有益的、值得做的，具体怎么实现其实没那么重要；如果未来 AI 真的足够厉害，完全交给它去做也可以。
 
-## <img src="please-answer-2026/oushigang.png" width="40" height="40" alt=""> 欧仕刚（PhD -2 年，北京）
+## <img src="please-answer-2026/oushigang.png" width="40" height="40" alt=""> [欧仕刚](https://osgood001.github.io/)（PhD -2 年，北京）
 
 > “您觉得随着 model 能力的进一步增强，未来科学家应该摆在什么地位?比如每个人都是PI，只出产idea，让手下的agent去验证吗?”
 
@@ -260,7 +260,7 @@ Harness依然重要，比如Gemini会被自己的乐观带偏，一直处在幻�
 
 真正好的justification，特别是正确的理解，会带来正向的anomaly。例如可以看到一些很难伪造的神奇现象，或者实现目标，或者以极低算力、有限信息算出来一些跟实验对上的图。在这种情形下，我们可以低成本地验证AI做对了、实现目的了。注意这个不是指那种well-defined目标下的验收门：主要目的不是防hack，而是不要被AI带到post-hoc justification的泥潭里。
 
-## <img src="please-answer-2026/zhenglongli.png" width="40" height="40" alt=""> 郑隆立（PhD -2 年，广州）
+## <img src="please-answer-2026/zhenglongli.png" width="40" height="40" alt=""> [郑隆立](https://br0kensmi1e.github.io/)（PhD -2 年，广州）
 
 我最近最有感的一点：理解不了，很多时候不是脑子跟不上，而是现在我手里的这个说法，本身就没法判断对错。前阵子 agent 给我讲它设计的架构，我看完就是“判断不出来对不对”：每个字都懂，但不知道在哪儿能说“不对”。它后来说，写不出“改了这个会怎样”的东西，就只是被命名了，还没被设计出来。我觉得挺对：如果我说不出“它对的话我该看到什么”，那“懂了”大概就是被说服了。
 
@@ -282,7 +282,7 @@ harness 我也折腾了一些，觉得会死的只是规定步骤那层。真正
 
 我觉得 AI 的知识、理解力乃至 scientific taste 都会超越人类。以前只有深度理解才能推进一项工作，在未来工作的推进和个人理解的提升这两个过程一定会加速剥离。推进一项工作只需要人把握大局、校准方向（因为工作的目标还是人确定的，所以最后一层一定要回到人），而细节更多是为了自我的提升才会受到关注，于项目推进的帮助一定会越来越小。
 
-## <img src="please-answer-2026/jiaoyuan.png" width="40" height="40" alt=""> 焦源（PhD -3 年，北京）
+## <img src="please-answer-2026/jiaoyuan.png" width="40" height="40" alt=""> [焦源](https://stokes-dot.github.io/Yuan-Jiao/)（PhD -3 年，北京）
 
 前两天刚好去深圳开会，发现不少同行多多少少都有些相同的焦虑。单从利用AI搞科研这个事情上来讲，我应该也算是比较激进的，近三到四个月在GPT上又烧掉了400亿token，完整地搞了一波电子结构软件的开发（当然，我不是许愿学派的信徒）。
 
@@ -294,7 +294,7 @@ harness 我也折腾了一些，觉得会死的只是规定步骤那层。真正
 
 那么ai已经做完了后面几轮研究，我为什么一定要赶上它呢？我想这种焦虑很大程度上来源于整个学术体系对人的异化，从研究生到老师都需要不断作出科研产出来证明自己的价值。我们花了这么大的力气研究如何使用ai节约劳动时间，最后能不能允许我自己支配一下这些时间，凭着自己的好奇心去研究一些我觉得有意思的问题呢？我想，研究最后会回到出于人对自然的好奇上。
 
-相关的知乎问答“[AI攻陷黎曼猜想后，作为理论物理或者计算物理领域的研究者，我们的科研范式会有多大变化](https://www.zhihu.com/question/2108213053598741057/answer/2121645654120326023)”
+相关知乎问答“[AI攻陷黎曼猜想后，作为理论物理或者计算物理领域的研究者，我们的科研范式会有多大变化](https://www.zhihu.com/question/2108213053598741057/answer/2121645654120326023)”
 
 ## <img src="please-answer-2026/liuzongyue.png" width="40" height="40" alt=""> 刘宗岳（PhD -4 年，北京）
 

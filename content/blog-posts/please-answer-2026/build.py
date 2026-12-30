@@ -11,8 +11,9 @@ P=[]
 for s in re.split(r'(?m)^(?=## <img )',src)[1:]:
     h,b=s.split('\n',1); m=re.match(r'## <img src="([^"]+)"[^>]*> ([^（]+)(?:（(.+)）)?$',h.strip())
     img,name,lab=m.group(1),m.group(2).strip(),m.group(3) or ''
+    w=re.match(r'\[(.+)\]\((.+)\)$',name); name,url=w.groups() if w else (name,'')  # [name](personal website)
     b=re.sub(r'(?<![<(\[])(https?://[A-Za-z0-9._~:/?#@!$&*+,;=%-]+)',r'<\1>',b.strip())
-    P.append(dict(img=img,name=name,lab=lab,raw=b,html=md.render(b).replace("<p>（后续补充）",'<p class="add">（后续补充）').replace("<p>补一条",'<p class="add">补一条')))
+    P.append(dict(img=img,name=name,url=url,lab=lab,raw=b,html=md.render(b).replace("<p>（后续补充）",'<p class="add">（后续补充）').replace("<p>补一条",'<p class="add">补一条')))
 q,A=P[0],P[1:]
 for i,a in enumerate(A):
     a['id']=f'a{i+1}'; m=re.match(r'PhD ([+-]\d+(?:\.\d+)?) 年(（[^）]*）)?(?:，(.+))?$',a['lab'])
@@ -43,8 +44,9 @@ for a in A:
 if max(k for _,k in seen)>1: print('WARNING: more than two rows on the timeline')
 ticks=''.join(f'<i style="left:{(pos(y)+.5)/SL*100:.3f}%"{" class=zero" if y==0 else ""}>{"拿到 PhD" if y==0 else ("+" if y>0 else "−")+str(abs(y))+" 年"}</i>' for y in (15,10,5,0,-6))
 ticks+=f'<i style="left:{(AI+.5)/SL*100:.3f}%">AI</i>'
+for a in A: a['link']=f'<a href="{a["url"]}" title="{a["name"]}的网站">{a["name"]}</a>' if a['url'] else a['name']
 arts=''.join(f'''<article id="{a["id"]}" class="{a["cls"]}">
-<header><div class="who"><img src="{a["img"]}" alt=""><div><h2>{a["name"]}</h2><p><b>{a["sub"]}</b>{"<br>"+a["city"] if a["city"] else ""}</p></div></div></header>
+<header><div class="who"><img src="{a["img"]}" alt=""><div><h2>{a["link"]}</h2><p><b>{a["sub"]}</b>{"<br>"+a["city"] if a["city"] else ""}</p></div></div></header>
 <div class="body">
 {a["html"]}</div>
 </article>
@@ -73,18 +75,18 @@ h1 span{display:inline-block}h1{margin:0;text-align:center;text-wrap:balance;fon
 .axis{position:absolute;left:0;right:0;bottom:44px;height:2px;background:var(--ink)}.axis i{position:absolute;top:8px;transform:translateX(-50%);font-style:normal;font-size:14px;line-height:22px;color:var(--mut);white-space:nowrap}
 .axis i::before{content:"";position:absolute;left:50%;top:-13px;width:2px;height:10px;background:var(--ink)}.axis .zero{color:var(--ink);font-weight:600}
 .rail{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:32px}
-.rail .wrap{display:flex;gap:10px;justify-content:center;padding-top:10px;padding-bottom:10px;overflow-x:auto}
+.rail .wrap{display:flex;gap:6px;justify-content:safe center;padding-top:10px;padding-bottom:10px;overflow-x:auto}
 .rail a{flex:none;border-radius:50%;border:3px solid transparent;line-height:0;opacity:.5;transition:opacity .2s}.rail a:hover,.rail a.on{opacity:1}.rail a.on{border-color:var(--c)}.rail img{width:32px;height:32px;border-radius:50%;object-fit:cover}
 article{display:grid;grid-template-columns:280px minmax(0,1fr);gap:64px;padding:80px 0;border-bottom:1px solid var(--line);scroll-margin-top:58px}
 article:last-of-type{border:0}article header{position:sticky;top:92px;align-self:start}
 .who{display:flex;gap:16px;align-items:center}.who img{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--panel)}
-h2{margin:0;font-size:24px;line-height:1.4}.who p{margin:2px 0 0;font-size:14px;line-height:1.6;color:var(--mut)}.who b{color:var(--c);font-size:17px}
+h2{margin:0;font-size:24px;line-height:1.4}h2 a{color:inherit;text-decoration:underline;text-decoration-color:var(--c);text-decoration-thickness:2px;text-underline-offset:6px}h2 a:hover{color:var(--c)}.who p{margin:2px 0 0;font-size:14px;line-height:1.6;color:var(--mut)}.who b{color:var(--c);font-size:17px}
 .body{max-width:37em}.body>p{margin:0 0 1.25em}.body>:last-child{margin-bottom:0}.body .add{margin-top:2em;padding-top:1.2em;border-top:1px dashed var(--mut)}.body>:first-child{margin-top:0}
 blockquote{margin:2em 0 1em;padding:16px 22px;background:var(--panel);border-radius:4px;color:var(--mut)}blockquote p{margin:0}
 .body ul,.body ol{padding-left:1.5em;margin:0 0 1.1em}.body li{margin-bottom:.7em;padding-left:.3em}.body li p{margin:0}details p{margin:0 0 1.25em}details p:last-child{margin-bottom:0}summary{cursor:pointer;width:fit-content;padding:6px 0;color:var(--c);font-weight:600;text-align:left}details[open] summary{margin-bottom:.8em}details[open] .o,details:not([open]) .c{display:none}.body li::marker{color:var(--c);font-weight:600}.body a{color:var(--c);word-break:break-all}
 footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid var(--ink)}
 :focus-visible{outline:3px solid var(--post);outline-offset:3px}
-@media(max-width:820px){.wrap{padding:0 20px}.top{padding-top:40px}.ask{padding:24px 20px}.intro{padding:0}body{font-size:17px}.intro,.ask,.body{text-align:left}article{grid-template-columns:minmax(0,1fr);gap:28px;padding:52px 0}article header{position:static;display:flex;justify-content:space-between;align-items:center;gap:12px}.rail .wrap{justify-content:flex-start;scrollbar-width:none}.rail .wrap::-webkit-scrollbar{display:none}
+@media(max-width:820px){.wrap{padding:0 20px}.top{padding-top:40px}.ask{padding:24px 20px}.intro{padding:0}body{font-size:17px}.intro,.ask,.body{text-align:left}article{grid-template-columns:minmax(0,1fr);gap:28px;padding:52px 0}article header{position:static;display:flex;justify-content:space-between;align-items:center;gap:12px}.rail .wrap{gap:10px;justify-content:flex-start;scrollbar-width:none}.rail .wrap::-webkit-scrollbar{display:none}
 .asker,.scroll{display:none}.who img{width:60px;height:60px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media print{.rail{display:none}article header{position:static}}
