@@ -53,6 +53,7 @@ arts=''.join(f'''<article id="{a["id"]}" class="{a["cls"]}">
 ''' for a in A)
 rail=f'<a href="#q" class="ai" title="问题" aria-label="问题"><img src="{q["img"]}" alt=""></a>'+''.join(f'<a href="#{a["id"]}" class="{a["cls"]}" title="{a["name"]}" aria-label="{a["name"]}"><img src="{a["img"]}" alt=""></a>' for a in A)
 CSS='''
+/* --u: 1px, smaller when the window is narrower than the timeline, so the whole timeline always fits */
 :root{--bg:#F4F7F9;--panel:#FFFFFF;--ink:#12202B;--mut:#546371;--line:#C9D4DB;--post:#0C5C70;--pre:#B0420C;--ai:#12202B;color-scheme:light dark}
 @media(prefers-color-scheme:dark){:root{--bg:#0E161C;--panel:#16212A;--ink:#E3EBF0;--mut:#9AAAB6;--line:#2C3B46;--post:#63C3D8;--pre:#F2935A;--ai:#E3EBF0}}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -67,12 +68,12 @@ h1 span{display:inline-block}h1{margin:0;text-align:center;text-wrap:balance;fon
 .intro,.ask,.body{text-align:justify;text-autospace:normal;text-spacing-trim:trim-start;line-break:strict;hanging-punctuation:allow-end}
 .ask p{margin:0 0 1.15em}.ask p:last-child{margin:0}
 .asker{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:40px}.asker a{line-height:0;border-radius:50%}.asker img{width:72px;height:72px;border-radius:50%;transition:transform .2s}.asker a:hover img,.asker a:focus-visible img{transform:scale(1.1)}.ask{scroll-margin-top:32px}
-.scroll{overflow-x:auto}.fan{position:relative;height:400px;min-width:1100px}
+.scroll{container-type:inline-size}.fan{--u:min(1px,100cqw/1116);position:relative;height:400px}
 .fan svg{position:absolute;inset:0;width:100%;height:100%}.fan path{fill:none;stroke:var(--c);stroke-width:1.6;opacity:.55;transition:opacity .2s,stroke-width .2s}.fan path.on{opacity:1;stroke-width:3.5}
-.node{position:absolute;bottom:calc(64px + var(--k)*84px);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;color:var(--ink);text-decoration:none;font-size:14px;line-height:24px;white-space:nowrap}
-.node img{width:42px;height:42px;border-radius:50%;border:3px solid var(--c);background:var(--panel);object-fit:cover;transition:transform .2s}.node:hover img,.node:focus-visible img{transform:scale(1.18)}
+.node{position:absolute;bottom:calc(64px + var(--k)*84*var(--u));transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;color:var(--ink);text-decoration:none;font-size:calc(14*var(--u));line-height:calc(24*var(--u));white-space:nowrap}
+.node img{width:calc(42*var(--u));height:calc(42*var(--u));border-radius:50%;border:3px solid var(--c);background:var(--panel);object-fit:cover;transition:transform .2s}.node:hover img,.node:focus-visible img{transform:scale(1.18)}
 .node span{background:var(--bg);padding:0 3px}
-.axis{position:absolute;left:0;right:0;bottom:44px;height:2px;background:var(--ink)}.axis i{position:absolute;top:8px;transform:translateX(-50%);font-style:normal;font-size:14px;line-height:22px;color:var(--mut);white-space:nowrap}
+.axis{position:absolute;left:0;right:0;bottom:44px;height:2px;background:var(--ink)}.axis i{position:absolute;top:8px;transform:translateX(-50%);font-style:normal;font-size:max(11px,14*var(--u));line-height:22px;color:var(--mut);white-space:nowrap}
 .axis i::before{content:"";position:absolute;left:50%;top:-13px;width:2px;height:10px;background:var(--ink)}.axis .zero{color:var(--ink);font-weight:600}
 .rail{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:32px}
 .rail .wrap{display:flex;gap:6px;justify-content:safe center;padding-top:10px;padding-bottom:10px;overflow-x:auto}
@@ -81,7 +82,7 @@ article{display:grid;grid-template-columns:280px minmax(0,1fr);gap:64px;padding:
 article:last-of-type{border:0}article header{position:sticky;top:92px;align-self:start}
 .who{display:flex;gap:16px;align-items:center}.who img{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--panel)}
 h2{margin:0;font-size:24px;line-height:1.4}h2 a{color:inherit;text-decoration:underline;text-decoration-color:var(--c);text-decoration-thickness:2px;text-underline-offset:6px}h2 a:hover{color:var(--c)}.who p{margin:2px 0 0;font-size:14px;line-height:1.6;color:var(--mut)}.who b{color:var(--c);font-size:17px}
-.body{max-width:37em}.body>p{margin:0 0 1.25em}.body>:last-child{margin-bottom:0}.body .add{margin-top:2em;padding-top:1.2em;border-top:1px dashed var(--mut)}.body>:first-child{margin-top:0}
+.body{max-width:37em}.body>p{margin:0 0 1.25em}.body>:last-child{margin-bottom:0}.body hr{margin:2em 0 1.2em;border:0;border-top:1px dashed var(--mut)}.body .add{margin-top:2em;padding-top:1.2em;border-top:1px dashed var(--mut)}.body>:first-child{margin-top:0}
 blockquote{margin:2em 0 1em;padding:16px 22px;background:var(--panel);border-radius:4px;color:var(--mut)}blockquote p{margin:0}
 .body ul,.body ol{padding-left:1.5em;margin:0 0 1.1em}.body li{margin-bottom:.7em;padding-left:.3em}.body li p{margin:0}details p{margin:0 0 1.25em}details p:last-child{margin-bottom:0}summary{cursor:pointer;width:fit-content;padding:6px 0;color:var(--c);font-weight:600;text-align:left}details[open] summary{margin-bottom:.8em}details[open] .o,details:not([open]) .c{display:none}.body li::marker{color:var(--c);font-weight:600}.body a{color:var(--c);word-break:break-all}
 footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid var(--ink)}
@@ -94,13 +95,12 @@ footer{padding:32px 0 72px;color:var(--mut);font-size:14px;border-top:3px solid 
 JS='''
 const fan=document.querySelector('.fan'),svg=fan.querySelector('svg'),nodes=[...fan.querySelectorAll('.node')],calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 let first=true;
-function draw(){const f=fan.getBoundingClientRect(),x0=f.width/2;svg.innerHTML='';
+function draw(){const f=fan.getBoundingClientRect(),x0=f.width/2;if(!x0)return;svg.innerHTML='';
  nodes.forEach((n,i)=>{const r=n.querySelector('img').getBoundingClientRect(),x=r.left-f.left+r.width/2,y=r.top-f.top;
   const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('class',n.classList[1]);p.setAttribute('d',`M${x0},6 C${x0},${y*.62} ${x},${y*.3} ${x},${y}`);svg.append(p);
   if(first&&!calm){const L=p.getTotalLength();p.animate([{strokeDasharray:L,strokeDashoffset:L},{strokeDasharray:L,strokeDashoffset:0}],{duration:1100,delay:i*60,easing:'ease-out',fill:'backwards'})}
   n.onmouseenter=n.onfocus=()=>p.classList.add('on');n.onmouseleave=n.onblur=()=>p.classList.remove('on')});first=false}
-{const s=document.querySelector('.scroll');s.scrollLeft=(s.scrollWidth-s.clientWidth)/2}
-draw();addEventListener('resize',draw);
+new ResizeObserver(draw).observe(fan);
 const links=new Map([...document.querySelectorAll('.rail a')].map(a=>[a.hash.slice(1),a]));
 const io=new IntersectionObserver(es=>es.forEach(e=>{const a=links.get(e.target.id);a.classList.toggle('on',e.isIntersecting);if(e.isIntersecting){const w=a.parentNode;w.scrollTo({left:a.offsetLeft-w.offsetLeft-(w.clientWidth-a.offsetWidth)/2,behavior:calm?'auto':'smooth'})}}),{rootMargin:'-30% 0px -69% 0px'});
 document.querySelectorAll('article,.ask').forEach(a=>io.observe(a));
